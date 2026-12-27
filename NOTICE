@@ -2,7 +2,7 @@ AStop
 Copyright 2026 zeaolv
 
 本仓库（开源 UI App）以 Apache License 2.0 发布。
-core-sdk 是二进制依赖，不属于本仓库，另有许可。
+core-sdk 是二进制依赖，不属于本仓库，许可见 https://github.com/zzaolv/astop-core-dist 的 LICENSE。
 
 designsystem/src/main/kotlin/com/zeaolv/astop/designsystem/glass/interactive/ 及部分液态玻璃
 组件（开关、滑块、按钮）改编自 Kyant0/AndroidLiquidGlass 的 catalog 示例

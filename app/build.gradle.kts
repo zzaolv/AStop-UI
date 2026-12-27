@@ -35,6 +35,10 @@ val hasReleaseSigning =
         !it.isNullOrBlank()
     }
 
+// 只构建未签名的 release 包（产物 app-release-unsigned.apk），由发布流程另行签名
+val unsignedRelease: Boolean =
+    providers.gradleProperty("astop.unsignedRelease").map { it.toBoolean() }.getOrElse(false)
+
 // 版本由 tools/version.sh 按当前提交计算；经 git 别名调用，Windows 上也能用 Git 自带的 sh
 val (calVerName, calVerCode) =
     providers
@@ -146,7 +150,7 @@ gradle.taskGraph.whenReady {
     val releaseRequested = allTasks.any {
         it.name == "assembleRelease" || it.name == "bundleRelease"
     }
-    if (releaseRequested && !hasReleaseSigning) {
+    if (releaseRequested && !hasReleaseSigning && !unsignedRelease) {
         throw GradleException(
             "缺少正式签名配置：需要提供 ASTOP_KEYSTORE_PATH、ASTOP_KEYSTORE_PASSWORD、" +
                 "ASTOP_KEY_ALIAS、ASTOP_KEY_PASSWORD（Gradle 属性或环境变量）。release 构建不会回落 debug 签名。"
