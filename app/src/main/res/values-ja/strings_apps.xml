@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="apps_filter_count">%1$s %2$d</string>
+    <string name="apps_user_badge">ユーザー %1$d</string>
+    <string name="apps_status_freeze_in">%1$s · %2$d 秒後に凍結</string>
+    <string name="apps_status_hold">%1$s · %2$s</string>
+    <string name="app_cfg_section_wake">ウェイク</string>
+    <string name="app_cfg_section_freeze">凍結の動作</string>
+    <string name="app_cfg_process_more">その他のプロセス（%1$d）</string>
+    <string name="app_cfg_process_less">折りたたむ</string>
+    <string name="app_cfg_policy_link">連動</string>
+    <string name="app_cfg_more_details">詳細を見る</string>
+</resources>

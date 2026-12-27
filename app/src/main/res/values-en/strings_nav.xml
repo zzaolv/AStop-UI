@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="setup_connecting_title">Connecting to the daemon</string>
+    <string name="setup_connecting_body">Reconnecting to the daemon. This usually takes a few seconds.</string>
+    <string name="status_banner_connecting">Connecting to daemon…</string>
+    <string name="status_banner_daemon_stopped">Daemon not running</string>
+    <string name="status_banner_no_root">Root access not granted</string>
+    <string name="status_banner_root_denied">Root access denied</string>
+    <string name="status_banner_unsupported">Device not supported</string>
+    <string name="status_banner_module_missing">Boot module not installed</string>
+    <string name="status_banner_module_outdated">Boot module needs an update</string>
+    <string name="status_banner_pending_reboot">Takes effect after reboot</string>
+    <string name="status_banner_daemon_updating">Updating daemon</string>
+    <string name="status_banner_lsposed_missing">LSPosed not detected</string>
+    <string name="status_banner_scope_missing">LSPosed scope not selected</string>
+    <string name="status_banner_controller_other">Controlled by another app</string>
+    <string name="status_banner_tap_cd">Tap to fix</string>
+    <string name="tab_core">Core</string>
+    <string name="core_apps_title">App settings</string>
+    <string name="core_apps_summary">%1$d running · %2$d frozen · %3$d foreground</string>
+    <string name="core_apps_summary_empty">Manage freezing and background policy for each app</string>
+    <string name="core_events_view_all">View all</string>
+    <string name="ext_center_title">Extension center</string>
+    <string name="diag_detail_title">Diagnostics detail</string>
+    <string name="account_avatar_cd">Account center</string>
+</resources>

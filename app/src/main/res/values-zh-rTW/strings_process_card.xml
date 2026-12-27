@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="process_card_adj_label">回收優先順序 · %1$s %2$d</string>
+    <string name="process_card_adj_original">原值 %1$d · %2$s</string>
+    <string name="process_card_adj_modified">修改後 %1$d · %2$s</string>
+    <string name="process_card_adj_description">回收優先順序：%1$s</string>
+    <string name="process_card_adj_band_system">系統常駐</string>
+    <string name="process_card_adj_band_foreground">前景</string>
+    <string name="process_card_adj_band_visible">可見</string>
+    <string name="process_card_adj_band_service">背景服務</string>
+    <string name="process_card_adj_band_cached">快取</string>
+    <string name="process_card_fgs_data_sync">資料同步</string>
+    <string name="process_card_fgs_media_playback">媒體播放</string>
+    <string name="process_card_fgs_phone_call">通話</string>
+    <string name="process_card_fgs_location">位置</string>
+    <string name="process_card_fgs_connected_device">連接裝置</string>
+    <string name="process_card_fgs_media_projection">螢幕投放</string>
+    <string name="process_card_fgs_camera">相機</string>
+    <string name="process_card_fgs_microphone">麥克風</string>
+    <string name="process_card_fgs_health">健康</string>
+    <string name="process_card_fgs_remote_messaging">遠端訊息</string>
+    <string name="process_card_fgs_system_exempted">系統豁免</string>
+    <string name="process_card_fgs_short_service">短時服務</string>
+    <string name="process_card_fgs_file_management">檔案管理</string>
+    <string name="process_card_fgs_media_processing">媒體處理</string>
+    <string name="process_card_fgs_special_use">特殊用途</string>
+    <string name="process_card_service_uptime">已執行 %1$s</string>
+</resources>

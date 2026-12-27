@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="runtime_processes">프로세스</string>
+    <string name="runtime_process_count">프로세스 %1$d개</string>
+    <string name="runtime_configure">설정</string>
+    <string name="runtime_frozen_for">동결 경과 시간</string>
+    <string name="runtime_freeze_in">동결까지 남은 시간</string>
+    <string name="runtime_hold">동결 보류 사유</string>
+    <string name="runtime_partial_thaw">푸시 프로세스를 일시적으로 해동 중</string>
+    <string name="runtime_counter_freeze">동결 횟수</string>
+    <string name="runtime_counter_wake">깨움 횟수</string>
+    <string name="runtime_counter_force_stop">강제 중지 횟수</string>
+    <string name="runtime_counters_since_boot">이번 부팅 이후</string>
+</resources>

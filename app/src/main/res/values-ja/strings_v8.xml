@@ -1,0 +1,68 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- 共通操作とステータス -->
+    <string name="action_confirm_delete">削除を確定</string>
+    <string name="running_badge_freeze_in">%1$d 秒後に凍結</string>
+
+    <!-- ライセンス購入 -->
+    <string name="purchase_pricing_title">AStop Pro ライセンス</string>
+    <string name="purchase_badge_lifetime">買い切り</string>
+    <string name="purchase_no_refund_hint">ライセンスはアカウントに紐づきます。有効化後の返金はできません。</string>
+    <string name="purchase_payment_title">QR コードでお支払い</string>
+    <string name="purchase_payment_hint">QR コードを保存し、Alipay または WeChat Pay でスキャンしてください。備考欄にアカウントメールをご記入ください。</string>
+    <string name="purchase_method_alipay">Alipay</string>
+    <string name="purchase_method_wechat">WeChat Pay</string>
+    <string name="purchase_scan_alipay">Alipay でスキャンして決済を完了</string>
+    <string name="purchase_scan_wechat">WeChat でスキャンして決済を完了</string>
+    <string name="purchase_save_qr">QR コードをアルバムに保存</string>
+    <string name="purchase_qr_saved">QR コードをアルバムに保存しました</string>
+    <string name="purchase_qr_save_failed">保存に失敗しました。権限を確認して再試行してください</string>
+    <string name="purchase_how_to_activate">有効化の手順</string>
+    <string name="purchase_step_1_title">アカウントを備考に記入して送金</string>
+    <string name="purchase_step_1_body">お支払い時の備考欄に AStop のアカウントまたはメールアドレスをご記入ください。</string>
+    <string name="purchase_step_2_title">コードを受け取り有効化</string>
+    <string name="purchase_step_2_body">決済スクリーンショットを %1$s へ送信し、受け取ったコードを入力すると即座に有効化されます。</string>
+    <string name="purchase_copy_email">サポートメールをコピー</string>
+    <string name="purchase_email_copied">サポートメールをコピーしました</string>
+
+    <!-- アップデート確認 -->
+    <string name="updates_not_checked">未確認</string>
+    <string name="updates_changelog_title">更新履歴</string>
+    <string name="updates_daemon_pending_hint">デーモンまたはカーネルプローブに適用待ちの更新があります。端末を再起動してください。</string>
+    <string name="updates_status_unofficial">非公式ビルドのためオンライン確認をスキップしました</string>
+    <string name="updates_checking">更新を確認中…</string>
+    <string name="updates_status_daemon_pending">再起動待ち</string>
+    <string name="updates_last_checked">確認成功: %1$s</string>
+    <string name="updates_badge_new">新しいバージョンがあります</string>
+    <string name="updates_current_compare">現在: %1$s</string>
+    <string name="updates_downloading">ダウンロード中 %1$d%%</string>
+    <string name="updates_go">更新する</string>
+    <string name="updates_ignore">スキップ</string>
+    <string name="updates_later">後で</string>
+
+    <!-- アプリ情報とライセンス -->
+    <string name="about_open_source_subtitle">利用しているオープンソースコンポーネントとライセンス全文を表示</string>
+    <string name="licenses_backdrop_note">Compose 向けリアルタイムリキッドグラス光学レンダリングエンジン</string>
+    <string name="licenses_reicon_note">アイコンシステムおよびベクター描画基盤ライブラリ</string>
+    <string name="licenses_androidx_note">Jetpack Compose、Lifecycle、Navigation などの AndroidX 基盤ライブラリ</string>
+    <string name="licenses_kotlin_note">Kotlin 標準ライブラリ、コルーチンおよび非同期フローランタイム</string>
+    <string name="licenses_search_hint">ライブラリ名、作者、ライセンスで検索</string>
+    <string name="licenses_empty">一致するオープンソースライセンスがありません</string>
+    <string name="licenses_author">作者: %1$s</string>
+    <string name="licenses_view_full">ライセンス全文を表示</string>
+
+    <!-- 起動チェーン（本日の記録） -->
+    <string name="ext_wakechain_today_expand_search">対象アプリを検索・絞り込み</string>
+    <string name="ext_wakechain_today_filter_empty">現在の条件に一致する記録はありません</string>
+    <string name="ext_wakechain_today_search_hint">アプリ名またはパッケージ名を検索</string>
+    <string name="ext_wakechain_records_search_hint">呼び出し元、コンポーネント、トリガーを検索</string>
+    <string name="ext_wakechain_direct_allowed">精密許可ルールを作成しました</string>
+    <string name="ext_wakechain_direct_blocked">精密ブロックルールを作成しました</string>
+    <string name="ext_wakechain_direct_allowed_tag">このチェーンを許可済み</string>
+    <string name="ext_wakechain_direct_blocked_tag">このチェーンを遮断済み</string>
+    <string name="ext_wakechain_allow_chain">このチェーンを許可</string>
+    <string name="ext_wakechain_block_chain">このチェーンを遮断</string>
+    <string name="ext_wakechain_records_loaded">読込済み</string>
+    <string name="updates_check_failed">確認に失敗しました。再試行してください</string>
+    <string name="ext_catalog_stale">更新できません。前回の一覧を表示中です</string>
+</resources>

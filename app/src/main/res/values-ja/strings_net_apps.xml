@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="net_apps_title">通信速度の対象アプリ</string>
+    <string name="net_apps_note">%1$s · 起動後の累計通信量</string>
+    <string name="net_apps_empty">通信の記録はありません</string>
+    <string name="net_apps_unknown_uid">UID %1$d</string>
+    <string name="net_apps_more">%1$s ほか %2$d 個のアプリ</string>
+    <string name="net_apps_total">↓ %1$s · ↑ %2$s</string>
+</resources>

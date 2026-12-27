@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="rt5_main_process">메인 프로세스</string>
+    <string name="rt5_role_push">푸시 프로세스</string>
+    <string name="rt5_net_speed">네트워크 속도</string>
+    <string name="rt5_net_updown">↓ %1$s · ↑ %2$s</string>
+    <string name="rt5_expand">펼치기</string>
+    <string name="rt5_collapse">접기</string>
+</resources>

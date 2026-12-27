@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="cfg5_critical_locked">此应用由系统决定为关键应用，不能修改。</string>
+    <string name="cfg5_critical_switch">关键应用</string>
+    <string name="cfg5_critical_locked_hint">系统核心应用，不能修改</string>
+    <string name="cfg5_critical_overridden">已手动设置</string>
+    <string name="cfg5_synthetic_hint">尚未运行过，显示默认配置；修改后立即生效。</string>
+    <string name="cfg5_critical_notice">关键应用始终豁免；关闭上方开关后可配置。</string>
+    <string name="cfg5_reset_text">该应用的模式、选项、子进程策略和关键应用的手动设置都会恢复为默认值。</string>
+</resources>

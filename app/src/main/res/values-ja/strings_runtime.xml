@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="runtime_processes">プロセス</string>
+    <string name="runtime_process_count">%1$d 個のプロセス</string>
+    <string name="runtime_configure">設定</string>
+    <string name="runtime_frozen_for">凍結からの時間</string>
+    <string name="runtime_freeze_in">凍結までの時間</string>
+    <string name="runtime_hold">凍結を保留中の理由</string>
+    <string name="runtime_partial_thaw">プッシュ用プロセスを一時的に解凍中</string>
+    <string name="runtime_counter_freeze">凍結回数</string>
+    <string name="runtime_counter_wake">復帰回数</string>
+    <string name="runtime_counter_force_stop">強制停止回数</string>
+    <string name="runtime_counters_since_boot">今回の起動以降</string>
+</resources>

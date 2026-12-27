@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="net_apps_title">속도 측정 앱</string>
+    <string name="net_apps_note">%1$s · 부팅 이후 누적 트래픽</string>
+    <string name="net_apps_empty">트래픽 기록이 없습니다</string>
+    <string name="net_apps_unknown_uid">UID %1$d</string>
+    <string name="net_apps_more">%1$s 외 %2$d개 앱</string>
+    <string name="net_apps_total">↓ %1$s · ↑ %2$s</string>
+</resources>

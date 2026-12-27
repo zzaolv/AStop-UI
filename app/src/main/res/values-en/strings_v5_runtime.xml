@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="rt5_main_process">Main process</string>
+    <string name="rt5_role_push">Push process</string>
+    <string name="rt5_net_speed">Network speed</string>
+    <string name="rt5_net_updown">↓ %1$s · ↑ %2$s</string>
+    <string name="rt5_expand">Expand</string>
+    <string name="rt5_collapse">Collapse</string>
+</resources>

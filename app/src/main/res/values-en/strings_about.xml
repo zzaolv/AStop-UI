@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="about_thanks">Special thanks: Backdrop, Reicon</string>
+    <string name="about_docs">Documentation</string>
+    <string name="about_feedback">Feedback</string>
+    <string name="about_current_version">Current version</string>
+    <string name="about_developer">Developer</string>
+    <string name="about_other">More</string>
+    <string name="about_changelog">Changelog</string>
+    <string name="about_changelog_subtitle">View version history and release notes</string>
+    <string name="about_open_failed">Couldn\'t open the link</string>
+</resources>

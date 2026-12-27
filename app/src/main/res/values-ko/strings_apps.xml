@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="apps_filter_count">%1$s %2$d</string>
+    <string name="apps_user_badge">사용자 %1$d</string>
+    <string name="apps_status_freeze_in">%1$s · %2$d초 후 동결</string>
+    <string name="apps_status_hold">%1$s · %2$s</string>
+    <string name="app_cfg_section_wake">깨우기</string>
+    <string name="app_cfg_section_freeze">동결 동작</string>
+    <string name="app_cfg_process_more">프로세스 더보기（%1$d）</string>
+    <string name="app_cfg_process_less">접기</string>
+    <string name="app_cfg_policy_link">연동</string>
+    <string name="app_cfg_more_details">자세히 보기</string>
+</resources>

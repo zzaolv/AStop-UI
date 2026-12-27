@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="activity_audio">오디오 재생</string>
+    <string name="activity_location">위치</string>
+    <string name="activity_network">대용량 전송</string>
+    <string name="activity_vpn">VPN</string>
+    <string name="activity_wallpaper">라이브 배경화면</string>
+    <string name="activity_projection">화면 녹화 또는 전송</string>
+    <string name="activity_dependency">포그라운드 앱에서 사용 중</string>
+    <string name="activity_job">백그라운드 작업</string>
+    <string name="activity_autofill">자동 완성</string>
+    <string name="activity_component">구성요소 실행</string>
+    <string name="activity_more">%1$s 외 %2$d개</string>
+    <string name="runtime_current_activity">현재 활동</string>
+</resources>

@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="account_center_title">アカウント</string>
+    <string name="account_center_account">アカウント</string>
+    <string name="account_login_register">ログイン / 新規登録</string>
+    <string name="account_login_register_hint">ログインするとクラウドバックアップを利用できます</string>
+    <string name="account_center_backup_row">バックアップと復元</string>
+    <string name="license_days_left">残り %1$d 日</string>
+    <string name="license_grace_badge">猶予期間</string>
+    <string name="license_busy_title">認証中…</string>
+    <string name="license_buy">購入</string>
+</resources>

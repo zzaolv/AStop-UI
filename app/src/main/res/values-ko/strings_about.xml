@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="about_thanks">감사의 말: Backdrop, Reicon</string>
+    <string name="about_docs">사용 설명서</string>
+    <string name="about_feedback">문제 신고</string>
+    <string name="about_current_version">현재 버전</string>
+    <string name="about_developer">개발자</string>
+    <string name="about_other">기타</string>
+    <string name="about_changelog">업데이트 내역</string>
+    <string name="about_changelog_subtitle">버전 기록과 변경 사항 보기</string>
+    <string name="about_open_failed">링크를 열 수 없습니다</string>
+</resources>

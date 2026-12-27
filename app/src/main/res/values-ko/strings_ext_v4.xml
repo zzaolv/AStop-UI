@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- 进程管理表格与悬浮栏、应用唤醒链路首页 / 单应用页 / 今日记录。 -->
+<resources>
+    <string name="ext_process_col_name">이름</string>
+    <string name="ext_process_col_pid">PID</string>
+    <string name="ext_process_col_res">RES</string>
+    <string name="ext_process_col_cpu">CPU%</string>
+    <string name="ext_process_filter">필터</string>
+    <string name="ext_process_filter_apps">Android 앱</string>
+    <string name="ext_process_filter_native">기타 프로세스</string>
+    <string name="ext_process_filter_all">모든 프로세스</string>
+    <string name="ext_process_group_procs">프로세스 %1$d개</string>
+    <string name="ext_process_expand">펼치기</string>
+    <string name="ext_process_collapse">접기</string>
+    <string name="ext_process_open_app">앱 프로세스 보기</string>
+    <string name="ext_wakechain_master_title">앱 깨우기 차단</string>
+    <string name="ext_wakechain_stat_rules">사용자 규칙</string>
+    <string name="ext_wakechain_stat_today_blocked">오늘 차단</string>
+    <string name="ext_wakechain_history">기록</string>
+    <string name="ext_wakechain_filter_custom">사용자 규칙 있음</string>
+    <string name="ext_wakechain_apps_empty">일치하는 앱이 없습니다</string>
+    <string name="ext_wakechain_rule_count_badge">규칙 %1$d개</string>
+    <string name="ext_wakechain_menu_more">더보기</string>
+    <string name="ext_wakechain_app_rules_title">사용자 규칙</string>
+    <string name="ext_wakechain_app_rules_empty">이 앱에는 아직 사용자 규칙이 없습니다</string>
+    <string name="ext_wakechain_today_records">오늘 기록</string>
+    <string name="ext_wakechain_today_title">오늘의 앱 깨우기 체인 기록</string>
+    <string name="ext_wakechain_today_total">오늘 총 실행</string>
+    <string name="ext_wakechain_today_empty">오늘 기록이 없습니다</string>
+    <string name="ext_wakechain_today_app_empty">이 앱의 오늘 기록이 없습니다</string>
+    <string name="ext_wakechain_pill_triggers">%1$d회 실행</string>
+    <string name="ext_wakechain_pill_allowed">%1$d회 허용</string>
+    <string name="ext_wakechain_pill_blocked">%1$d회 차단</string>
+    <string name="ext_wakechain_record_title">%1$s %2$s</string>
+</resources>

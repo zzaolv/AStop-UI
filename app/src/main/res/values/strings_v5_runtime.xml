@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="rt5_main_process">主进程</string>
+    <string name="rt5_role_push">推送进程</string>
+    <string name="rt5_net_speed">网速</string>
+    <string name="rt5_net_updown">↓ %1$s · ↑ %2$s</string>
+    <string name="rt5_expand">展开</string>
+    <string name="rt5_collapse">收起</string>
+</resources>

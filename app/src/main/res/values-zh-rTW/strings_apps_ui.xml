@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="apps_ui_loading">載入中</string>
+    <string name="apps_ui_search">搜尋</string>
+    <string name="apps_ui_more">更多</string>
+    <string name="apps_ui_critical_notice">關鍵應用程式一律豁免；在右上角的設定中關閉「關鍵應用程式」後即可變更。</string>
+</resources>

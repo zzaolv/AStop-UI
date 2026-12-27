@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- 进程管理表格与悬浮栏、应用唤醒链路首页 / 单应用页 / 今日记录。 -->
+<resources>
+    <string name="ext_process_col_name">名前</string>
+    <string name="ext_process_col_pid">PID</string>
+    <string name="ext_process_col_res">RES</string>
+    <string name="ext_process_col_cpu">CPU%</string>
+    <string name="ext_process_filter">絞り込み</string>
+    <string name="ext_process_filter_apps">Android アプリ</string>
+    <string name="ext_process_filter_native">その他のプロセス</string>
+    <string name="ext_process_filter_all">すべてのプロセス</string>
+    <string name="ext_process_group_procs">%1$d 個のプロセス</string>
+    <string name="ext_process_expand">展開</string>
+    <string name="ext_process_collapse">折りたたむ</string>
+    <string name="ext_process_open_app">アプリのプロセスを表示</string>
+    <string name="ext_wakechain_master_title">アプリの起床をブロック</string>
+    <string name="ext_wakechain_stat_rules">カスタムルール</string>
+    <string name="ext_wakechain_stat_today_blocked">今日のブロック</string>
+    <string name="ext_wakechain_history">履歴</string>
+    <string name="ext_wakechain_filter_custom">カスタムルールあり</string>
+    <string name="ext_wakechain_apps_empty">該当するアプリはありません</string>
+    <string name="ext_wakechain_rule_count_badge">%1$d 件のルール</string>
+    <string name="ext_wakechain_menu_more">その他</string>
+    <string name="ext_wakechain_app_rules_title">カスタムルール</string>
+    <string name="ext_wakechain_app_rules_empty">このアプリにはカスタムルールがまだありません</string>
+    <string name="ext_wakechain_today_records">今日の記録</string>
+    <string name="ext_wakechain_today_title">今日のアプリ起床チェーン記録</string>
+    <string name="ext_wakechain_today_total">今日の起動回数</string>
+    <string name="ext_wakechain_today_empty">今日の記録はありません</string>
+    <string name="ext_wakechain_today_app_empty">このアプリの今日の記録はありません</string>
+    <string name="ext_wakechain_pill_triggers">%1$d 回起動</string>
+    <string name="ext_wakechain_pill_allowed">%1$d 件許可</string>
+    <string name="ext_wakechain_pill_blocked">%1$d 件ブロック</string>
+    <string name="ext_wakechain_record_title">%1$s %2$s</string>
+</resources>

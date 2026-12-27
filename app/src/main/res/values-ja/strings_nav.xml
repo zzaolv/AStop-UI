@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="setup_connecting_title">デーモンに接続中</string>
+    <string name="setup_connecting_body">デーモンに再接続しています。通常は数秒で完了します。</string>
+    <string name="status_banner_connecting">デーモンに接続中…</string>
+    <string name="status_banner_daemon_stopped">デーモンが動作していません</string>
+    <string name="status_banner_no_root">root 権限がありません</string>
+    <string name="status_banner_root_denied">root 権限が拒否されました</string>
+    <string name="status_banner_unsupported">このデバイスは非対応です</string>
+    <string name="status_banner_module_missing">起動モジュール未インストール</string>
+    <string name="status_banner_module_outdated">起動モジュールの更新が必要です</string>
+    <string name="status_banner_pending_reboot">再起動後に有効</string>
+    <string name="status_banner_daemon_updating">デーモンを更新中</string>
+    <string name="status_banner_lsposed_missing">LSPosed が見つかりません</string>
+    <string name="status_banner_scope_missing">LSPosed のスコープ未選択</string>
+    <string name="status_banner_controller_other">他のアプリが制御中</string>
+    <string name="status_banner_tap_cd">タップして修復</string>
+    <string name="tab_core">コア</string>
+    <string name="core_apps_title">アプリ設定</string>
+    <string name="core_apps_summary">実行中 %1$d · 凍結 %2$d · フォアグラウンド %3$d</string>
+    <string name="core_apps_summary_empty">アプリごとの凍結とバックグラウンド方針を管理</string>
+    <string name="core_events_view_all">すべて表示</string>
+    <string name="ext_center_title">拡張センター</string>
+    <string name="diag_detail_title">診断の詳細</string>
+    <string name="account_avatar_cd">アカウントセンター</string>
+</resources>

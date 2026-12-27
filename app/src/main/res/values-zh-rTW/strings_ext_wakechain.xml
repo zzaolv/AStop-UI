@@ -1,0 +1,190 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- 主頁 -->
+    <string name="ext_wakechain_home_title">應用喚醒鏈路</string>
+    <string name="ext_wakechain_run_running">運作正常，正在攔截不該發生的應用互相喚醒。</string>
+    <string name="ext_wakechain_run_disabled">已關閉，所有喚醒都會放行。</string>
+    <string name="ext_wakechain_run_safe_mode">核心處於安全模式，規則已暫停，所有喚醒都會放行。</string>
+    <string name="ext_wakechain_run_offline">攔截模組未連線，暫時沒有生效。重新啟動裝置後會重新連線。</string>
+    <string name="ext_wakechain_state_syncing">規則正在同步，稍後生效。</string>
+    <string name="ext_wakechain_hooks_partial">部分攔截點無法使用，對應類型的喚醒無法被攔截。</string>
+    <string name="ext_wakechain_bypass_notice">有 %1$s 次攔截沒有被系統執行。</string>
+    <string name="ext_wakechain_open_events">查看記錄</string>
+    <string name="ext_wakechain_stats_blocked">已攔截</string>
+    <string name="ext_wakechain_stats_allowed">已放行</string>
+    <string name="ext_wakechain_unavailable">暫時讀取不到資料，請確認擴充功能已啟動後重試。</string>
+    <string name="ext_wakechain_system_caller">系統</string>
+    <string name="ext_wakechain_any_app">任意應用</string>
+
+    <!-- 單應用模式 -->
+    <string name="ext_wakechain_modes_title">單應用模式</string>
+    <string name="ext_wakechain_mode_allow">允許</string>
+    <string name="ext_wakechain_mode_restrict">限制</string>
+    <string name="ext_wakechain_mode_strict">嚴格</string>
+    <string name="ext_wakechain_mode_allow_hint">不攔截這個應用被喚醒。</string>
+    <string name="ext_wakechain_mode_restrict_hint">攔截它被其他應用拉起背景服務和接收廣播。</string>
+    <string name="ext_wakechain_mode_strict_hint">在限制的基礎上，也攔截被拉起介面和存取它的內容。</string>
+    <string name="ext_wakechain_mode_legend">%1$s：%2$s</string>
+    <string name="ext_wakechain_modes_view_set">已設定</string>
+    <string name="ext_wakechain_modes_view_third_party">第三方應用</string>
+    <string name="ext_wakechain_modes_view_all">全部應用</string>
+    <string name="ext_wakechain_modes_empty_set">還沒有應用被限制，可在「第三方應用」裡選擇應用設定。</string>
+    <string name="ext_wakechain_modes_empty">沒有符合的應用。</string>
+    <string name="ext_wakechain_search_apps">搜尋應用名稱或套件名稱</string>
+
+    <!-- 自訂規則 -->
+    <string name="ext_wakechain_rules_title">自訂規則</string>
+    <string name="ext_wakechain_rules_empty">還沒有自訂規則，可點右上角新增，或在攔截記錄裡從記錄建立。</string>
+    <string name="ext_wakechain_rule_add">新增規則</string>
+    <string name="ext_wakechain_rule_edit">編輯規則</string>
+    <string name="ext_wakechain_rule_title">%1$s → %2$s</string>
+    <string name="ext_wakechain_rule_sub">%1$s · %2$s</string>
+    <string name="ext_wakechain_rule_delete_title">刪除這條規則？</string>
+    <string name="ext_wakechain_rule_delete_text">刪除後可在 10 分鐘內復原。</string>
+    <string name="ext_wakechain_rule_created">已建立規則。</string>
+    <string name="ext_wakechain_effect_deny">攔截</string>
+    <string name="ext_wakechain_effect_allow">放行</string>
+    <string name="ext_wakechain_effect_deny_done">已攔截</string>
+    <string name="ext_wakechain_effect_allow_done">已放行</string>
+    <string name="ext_wakechain_field_caller">發起方套件名稱</string>
+    <string name="ext_wakechain_field_caller_user">發起方使用者 ID</string>
+    <string name="ext_wakechain_field_target">被喚醒應用套件名稱</string>
+    <string name="ext_wakechain_field_target_user">被喚醒使用者 ID</string>
+    <string name="ext_wakechain_field_any_hint">留空表示任意應用</string>
+    <string name="ext_wakechain_field_any_user_hint">留空表示所有使用者，主使用者為 0，分身如 999</string>
+    <string name="ext_wakechain_field_component">喚醒方式</string>
+    <string name="ext_wakechain_field_priority">優先順序（-1000～1000，大者優先）</string>
+    <string name="ext_wakechain_field_note">備註</string>
+    <string name="ext_wakechain_search_package">搜尋套件名稱</string>
+    <string name="ext_wakechain_component_any">任意方式</string>
+    <string name="ext_wakechain_component_activity">啟動介面</string>
+    <string name="ext_wakechain_component_service">啟動服務</string>
+    <string name="ext_wakechain_component_broadcast">傳送廣播</string>
+    <string name="ext_wakechain_component_provider">存取內容</string>
+    <string name="ext_wakechain_undo">復原</string>
+    <string name="ext_wakechain_undo_hint">剛剛修改了規則，可以復原。</string>
+    <string name="ext_wakechain_undone">已復原。</string>
+    <string name="ext_wakechain_undo_expired">復原已過期。</string>
+
+    <!-- 攔截記錄 -->
+    <string name="ext_wakechain_events_title">攔截記錄</string>
+    <string name="ext_wakechain_events_empty">還沒有記錄。</string>
+    <string name="ext_wakechain_events_clear">清空記錄</string>
+    <string name="ext_wakechain_events_clear_title">清空全部記錄？</string>
+    <string name="ext_wakechain_events_clear_text">攔截記錄與統計會被刪除，無法還原。</string>
+    <string name="ext_wakechain_events_cleared">記錄已清空。</string>
+    <string name="ext_wakechain_filter_all">全部</string>
+    <string name="ext_wakechain_filter_blocked">已攔截</string>
+    <string name="ext_wakechain_filter_bypassed">未生效</string>
+    <string name="ext_wakechain_badge_bypassed">未生效</string>
+    <string name="ext_wakechain_event_sub">%1$s · %2$s · %3$s</string>
+    <string name="ext_wakechain_from_event_title">從這筆記錄建立規則</string>
+    <string name="ext_wakechain_scope_title">適用範圍</string>
+    <string name="ext_wakechain_scope_precise">僅這一類喚醒</string>
+    <string name="ext_wakechain_scope_caller_target">這個發起方對該應用</string>
+    <string name="ext_wakechain_scope_target">任何應用對該應用</string>
+    <string name="ext_wakechain_scope_precise_hint">只比對與這筆記錄相同的喚醒。</string>
+    <string name="ext_wakechain_scope_caller_target_hint">這個發起方以同樣的方式喚醒該應用時比對。</string>
+    <string name="ext_wakechain_scope_target_hint">任何應用以同樣的方式喚醒該應用時比對。</string>
+    <string name="ext_wakechain_create_rule">建立規則</string>
+    <string name="ext_wakechain_view_diagnosis">查看判定過程</string>
+
+    <!-- 結果（原因碼） -->
+    <string name="ext_wakechain_result_allowed">已放行</string>
+    <string name="ext_wakechain_result_blocked">已攔截</string>
+    <string name="ext_wakechain_result_system_role">系統元件發起，已放行</string>
+    <string name="ext_wakechain_result_recent">剛剛使用過該應用，已放行</string>
+    <string name="ext_wakechain_result_notification">點擊通知拉起，已放行</string>
+    <string name="ext_wakechain_result_push">推播訊息，已放行</string>
+    <string name="ext_wakechain_result_self">應用自身的呼叫，已放行</string>
+    <string name="ext_wakechain_result_target_foreground">該應用正在前景，已放行</string>
+    <string name="ext_wakechain_result_launcher">從桌面開啟，已放行</string>
+    <string name="ext_wakechain_result_rule_allow">依你的規則放行</string>
+    <string name="ext_wakechain_result_safe_action">系統一般通知，已放行</string>
+    <string name="ext_wakechain_result_disabled">功能已關閉，已放行</string>
+    <string name="ext_wakechain_result_system_app">系統應用，已放行</string>
+    <string name="ext_wakechain_result_not_ready">保護尚未就緒，已放行</string>
+    <string name="ext_wakechain_result_critical">系統關鍵元件，已放行</string>
+    <string name="ext_wakechain_result_target_running">該應用已在背景執行，已放行</string>
+    <string name="ext_wakechain_result_foreground_caller">前景應用發起，已放行</string>
+    <string name="ext_wakechain_result_mode_allow">應用模式為允許，已放行</string>
+    <string name="ext_wakechain_result_paused">規則已暫停，已放行</string>
+    <string name="ext_wakechain_result_default_allow">沒有符合的規則，已放行</string>
+    <string name="ext_wakechain_result_mode_deny">依該應用的模式攔截</string>
+    <string name="ext_wakechain_result_rule_deny">依你的規則攔截</string>
+    <string name="ext_wakechain_result_default_deny">依預設設定攔截</string>
+
+    <!-- 診斷 -->
+    <string name="ext_wakechain_diagnose_title">判定過程</string>
+    <string name="ext_wakechain_diagnose_blocked">已攔截：%1$s</string>
+    <string name="ext_wakechain_diagnose_allowed">已放行：%1$s</string>
+    <string name="ext_wakechain_diagnose_differs">依現在的規則重新判定，結果與當時不同。</string>
+    <string name="ext_wakechain_diagnose_gone">這筆記錄已不存在。</string>
+    <string name="ext_wakechain_diagnose_steps">檢查過程</string>
+    <string name="ext_wakechain_diagnose_rule">符合的規則</string>
+    <string name="ext_wakechain_diagnose_target_state">當時該應用的狀態</string>
+    <string name="ext_wakechain_state_not_running">未執行</string>
+    <string name="ext_wakechain_state_background">背景執行</string>
+    <string name="ext_wakechain_state_foreground">前景</string>
+    <string name="ext_wakechain_state_frozen">已凍結</string>
+    <string name="ext_wakechain_step_system_uid">是否為系統應用</string>
+    <string name="ext_wakechain_step_ready">保護是否就緒</string>
+    <string name="ext_wakechain_step_enabled">功能是否開啟</string>
+    <string name="ext_wakechain_step_suspended">規則是否被暫停</string>
+    <string name="ext_wakechain_step_self">是否應用自身的呼叫</string>
+    <string name="ext_wakechain_step_critical">是否系統關鍵元件</string>
+    <string name="ext_wakechain_step_target_foreground">該應用是否在前景</string>
+    <string name="ext_wakechain_step_foreground_caller">發起方是否在前景</string>
+    <string name="ext_wakechain_step_launcher">是否從桌面開啟</string>
+    <string name="ext_wakechain_step_push">是否推播訊息</string>
+    <string name="ext_wakechain_step_safe_action">是否系統一般通知</string>
+    <string name="ext_wakechain_step_recent">是否剛使用過該應用</string>
+    <string name="ext_wakechain_step_rule">依規則判定</string>
+    <string name="ext_wakechain_step_default">沒有規則時的預設處置</string>
+    <string name="ext_wakechain_step_passed">不符合，繼續檢查</string>
+    <string name="ext_wakechain_step_matched">符合</string>
+    <string name="ext_wakechain_step_decided_block">在此判定為攔截</string>
+    <string name="ext_wakechain_step_decided_allow">在此判定為放行</string>
+    <string name="ext_wakechain_step_sub">%1$s · %2$s</string>
+
+    <!-- 設定 -->
+    <string name="ext_wakechain_settings_title">設定</string>
+    <string name="ext_wakechain_set_enabled">啟用</string>
+    <string name="ext_wakechain_set_enabled_hint">關閉後所有喚醒都會放行。</string>
+    <string name="ext_wakechain_set_default">沒有規則時</string>
+    <string name="ext_wakechain_set_default_hint">只對背景服務和廣播生效，不影響介面與內容存取。</string>
+    <string name="ext_wakechain_set_log_mode">記錄範圍</string>
+    <string name="ext_wakechain_log_mode_deny_only">只記錄攔截</string>
+    <string name="ext_wakechain_log_mode_wake">記錄攔截與喚醒</string>
+    <string name="ext_wakechain_log_mode_all">記錄全部</string>
+    <string name="ext_wakechain_set_grace">開機後放行時間（秒，0～%1$d）</string>
+    <string name="ext_wakechain_set_grace_hint">裝置啟動或模組載入後的這段時間內不攔截，避免影響開機。</string>
+    <string name="ext_wakechain_set_recent">最近使用保護（秒，0～%1$d）</string>
+    <string name="ext_wakechain_set_recent_hint">剛用過的應用在這段時間內不會被攔截，0 為關閉。</string>
+    <string name="ext_wakechain_set_retention">記錄保留天數（%1$d～%2$d）</string>
+    <string name="ext_wakechain_settings_out_of_range">數值超出範圍，未儲存。</string>
+
+    <!-- 應用詳情分區 -->
+    <string name="ext_wakechain_section_mode">喚醒鏈路模式</string>
+    <string name="ext_wakechain_section_no_recent">最近沒有攔截。</string>
+    <string name="ext_wakechain_section_recent_title">攔截了 %1$s 的喚醒</string>
+    <string name="ext_wakechain_section_open_events">查看攔截記錄</string>
+    <string name="ext_wakechain_section_open_home">開啟應用喚醒鏈路</string>
+    <string name="ext_wakechain_section_unavailable">暫時讀取不到資料。</string>
+
+    <!-- 使用者日誌 -->
+    <string name="ext_wakechain_log_mode_allow">應用的喚醒模式已設為允許</string>
+    <string name="ext_wakechain_log_mode_restrict">應用的喚醒模式已設為限制</string>
+    <string name="ext_wakechain_log_mode_strict">應用的喚醒模式已設為嚴格</string>
+    <string name="ext_wakechain_log_source_user">你</string>
+    <string name="ext_wakechain_log_source_model">智慧助理</string>
+    <string name="ext_wakechain_log_rule_saved_deny">已儲存攔截規則（%1$s操作）</string>
+    <string name="ext_wakechain_log_rule_saved_allow">已儲存放行規則（%1$s操作）</string>
+    <string name="ext_wakechain_log_rule_deleted_deny">已刪除攔截規則（%1$s操作）</string>
+    <string name="ext_wakechain_log_rule_deleted_allow">已刪除放行規則（%1$s操作）</string>
+    <string name="ext_wakechain_log_rule_undone">已復原最近一次規則修改</string>
+    <string name="ext_wakechain_log_paused">核心處於安全模式，喚醒規則已暫停</string>
+    <string name="ext_wakechain_log_resumed">喚醒規則已恢復</string>
+    <string name="ext_wakechain_log_sync_stalled">規則暫時沒有同步完成，將繼續重試</string>
+    <string name="ext_wakechain_log_bypass">有 %1$s 次攔截沒有被系統執行</string>
+</resources>

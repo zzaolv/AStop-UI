@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="activity_audio">Playing audio</string>
+    <string name="activity_location">Location</string>
+    <string name="activity_network">Heavy data transfer</string>
+    <string name="activity_vpn">VPN</string>
+    <string name="activity_wallpaper">Live wallpaper</string>
+    <string name="activity_projection">Recording or casting</string>
+    <string name="activity_dependency">Used by foreground app</string>
+    <string name="activity_job">Background job</string>
+    <string name="activity_autofill">Autofill</string>
+    <string name="activity_component">Running component</string>
+    <string name="activity_more">%1$s and %2$d more</string>
+    <string name="runtime_current_activity">Current activity</string>
+</resources>

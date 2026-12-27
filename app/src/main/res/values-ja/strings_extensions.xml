@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- 扩展 tab 与扩展中心的文案。 -->
+<resources>
+    <string name="ext_none_running">実行中の拡張機能はありません</string>
+    <string name="ext_none_running_body">拡張センターでインストールして有効にすると、ここに表示されます。</string>
+    <string name="ext_go_center">拡張センターへ</string>
+    <string name="ext_installed_empty">拡張機能はまだインストールされていません。</string>
+    <string name="ext_available">ダウンロード可能</string>
+    <string name="ext_update">更新</string>
+    <string name="ext_update_to">更新あり：バージョン %1$s</string>
+</resources>

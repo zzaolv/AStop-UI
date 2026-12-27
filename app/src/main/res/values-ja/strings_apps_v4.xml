@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="running_title">実行中 (%1$d)</string>
+    <string name="running_scope_third_party">サードパーティアプリ</string>
+    <string name="running_scope_system">システムアプリ</string>
+    <string name="running_scope_all">すべてのアプリ</string>
+    <string name="running_section_uncached">非キャッシュ</string>
+    <string name="running_section_cached">キャッシュ中</string>
+    <string name="running_empty">実行中のアプリはありません</string>
+    <string name="running_status_prefix">状態：%1$s</string>
+    <string name="running_status_frozen_for">%1$s（%2$s 凍結中）</string>
+    <string name="running_mech_manager">マネージャー凍結</string>
+    <string name="running_mech_uid">UID 凍結</string>
+    <string name="running_mech_millet">Millet</string>
+    <string name="running_mech_hans">Hans</string>
+    <string name="running_mech_signal">シグナル停止</string>
+    <string name="running_mech_pending">確認待ち</string>
+    <string name="running_frozen_duration">%1$s 凍結中</string>
+    <string name="running_recovering">復帰中</string>
+    <string name="running_reclaim_freed">−%1$s</string>
+    <string name="running_card_title">実行中</string>
+    <string name="running_card_empty">実行中のアプリとリソース使用量を表示</string>
+    <string name="core_apps_config_summary">全 %1$d · 凍結 %2$d · 除外 %3$d · 重要 %4$d</string>
+    <string name="config_show_system">システムアプリを表示</string>
+    <string name="runtime_behavior">動作</string>
+    <string name="runtime_memory_management">メモリ管理</string>
+    <string name="runtime_events">リアルタイムイベント</string>
+    <string name="runtime_freeze_mechanism">凍結方式</string>
+    <string name="runtime_process_policy">プロセスポリシー</string>
+    <string name="runtime_process_detail">プロセスの詳細</string>
+    <string name="runtime_process_active">動作中</string>
+</resources>

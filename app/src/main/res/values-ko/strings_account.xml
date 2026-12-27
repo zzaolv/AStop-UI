@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="account_center_title">계정</string>
+    <string name="account_center_account">계정</string>
+    <string name="account_login_register">로그인 / 가입</string>
+    <string name="account_login_register_hint">로그인하면 클라우드 백업을 사용할 수 있습니다</string>
+    <string name="account_center_backup_row">백업 및 복원</string>
+    <string name="license_days_left">%1$d일 남음</string>
+    <string name="license_grace_badge">유예 기간</string>
+    <string name="license_busy_title">활성화 중…</string>
+    <string name="license_buy">구매</string>
+</resources>

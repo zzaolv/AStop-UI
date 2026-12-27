@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="diag_last_check">最終確認 %1$s</string>
+    <string name="diag_checking">確認中…</string>
+    <string name="diag_probes_value">%1$d/%2$d 接続済み</string>
+    <string name="diag_ext_running_value">%1$d 件が実行中</string>
+    <string name="diag_db_value_idle">確認</string>
+    <string name="diag_checks_view_all">すべて表示（%1$d 件）</string>
+    <string name="diag_section_not_found">この診断項目は見つかりません</string>
+    <string name="diag_daemon_pending_text">新しいデーモンの準備ができました。次回の画面オフ時に切り替わります。今すぐ完了することもできます。</string>
+    <string name="diag_kernel_explain_none">デーモンに接続されていないため、イベントソースを取得できません。</string>
+    <string name="diag_kernel_explain_auto">この端末に最適なイベントソースを自動で選びます。</string>
+    <string name="diag_kernel_explain_ebpf">AStop 内蔵の eBPF プログラムでカーネルイベントを受け取ります。最も高速です。</string>
+    <string name="diag_kernel_explain_rekernel">Re:Kernel モジュール経由でカーネルイベントを受け取ります。</string>
+    <string name="diag_kernel_explain_hook">システムフック経由でイベントを取得します。一部の機能が制限される場合があります。</string>
+    <string name="diag_kernel_explain_off">カーネルイベントは無効です。一部の機能が制限されます。</string>
+    <string name="diag_kernel_missing">利用できない機能</string>
+    <string name="diag_checks_empty">確認項目はありません</string>
+    <string name="diag_export_unsupported">このバージョンでは診断パッケージのエクスポートに対応していません</string>
+</resources>

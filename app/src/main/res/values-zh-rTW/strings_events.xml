@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- 最近事件页与使用统计页。 -->
+<resources>
+    <string name="events_title">最近事件</string>
+    <string name="events_filter_all">全部</string>
+    <string name="events_filter_freeze">凍結</string>
+    <string name="events_filter_unfreeze">解凍</string>
+    <string name="events_filter_ended">行程結束</string>
+    <string name="events_filter_paused">暫停凍結</string>
+    <string name="events_view_by_app">依應用程式</string>
+    <string name="events_view_timeline">時間軸</string>
+    <string name="events_count">%1$d 筆</string>
+    <string name="events_day_today">今天</string>
+    <string name="events_day_yesterday">昨天</string>
+    <string name="events_empty_filtered">沒有符合條件的記錄</string>
+    <string name="events_end">沒有更多了</string>
+    <string name="usage_page_title">使用統計</string>
+    <string name="usage_cd_settings">使用資料設定</string>
+    <string name="usage_open_settings">前往設定</string>
+    <string name="usage_range_today">今天</string>
+    <string name="usage_range_7d">7 天</string>
+    <string name="usage_range_30d">30 天</string>
+    <string name="usage_total_title">使用總時長</string>
+    <string name="usage_sessions_count">共 %1$d 次使用</string>
+    <string name="usage_sessions_capped">超過 %1$d 次使用</string>
+    <string name="usage_daily_title">每日使用時長</string>
+    <string name="usage_chart_cd">最近 %1$d 天的每日使用時長長條圖</string>
+    <string name="usage_ranking_title">應用程式排行</string>
+    <string name="usage_range_empty">這段時間沒有使用記錄</string>
+    <string name="usage_load_failed">使用資料載入失敗</string>
+    <string name="usage_pending_hint">重新啟動後統計尚未就緒，最近的使用資料稍後顯示</string>
+</resources>

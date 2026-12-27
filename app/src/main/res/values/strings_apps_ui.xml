@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="apps_ui_loading">正在加载</string>
+    <string name="apps_ui_search">搜索</string>
+    <string name="apps_ui_more">更多</string>
+    <string name="apps_ui_critical_notice">关键应用始终豁免；在右上角的配置中关闭「关键应用」后可更改。</string>
+</resources>

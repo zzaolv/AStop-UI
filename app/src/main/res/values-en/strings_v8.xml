@@ -1,0 +1,68 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- General actions & status -->
+    <string name="action_confirm_delete">Confirm delete</string>
+    <string name="running_badge_freeze_in">Freeze in %1$ds</string>
+
+    <!-- Purchase license -->
+    <string name="purchase_pricing_title">AStop Pro License</string>
+    <string name="purchase_badge_lifetime">One-time</string>
+    <string name="purchase_no_refund_hint">Bound to your account. Digital licenses are non-refundable once activated.</string>
+    <string name="purchase_payment_title">Scan to Pay</string>
+    <string name="purchase_payment_hint">Save the QR code, scan via Alipay or WeChat Pay, and include your account email in the note.</string>
+    <string name="purchase_method_alipay">Alipay</string>
+    <string name="purchase_method_wechat">WeChat Pay</string>
+    <string name="purchase_scan_alipay">Scan with Alipay to complete payment</string>
+    <string name="purchase_scan_wechat">Scan with WeChat to complete payment</string>
+    <string name="purchase_save_qr">Save QR to Gallery</string>
+    <string name="purchase_qr_saved">Payment QR saved to gallery</string>
+    <string name="purchase_qr_save_failed">Failed to save QR. Please check storage permissions.</string>
+    <string name="purchase_how_to_activate">How to Activate</string>
+    <string name="purchase_step_1_title">Complete Payment with Account Note</string>
+    <string name="purchase_step_1_body">Add your AStop account or email in the payment remark so your license can be issued quickly.</string>
+    <string name="purchase_step_2_title">Receive &amp; Enter Activation Code</string>
+    <string name="purchase_step_2_body">Send your payment receipt to %1$s, then enter the activation code on the license screen.</string>
+    <string name="purchase_copy_email">Copy Support Email</string>
+    <string name="purchase_email_copied">Support email copied</string>
+
+    <!-- Updates -->
+    <string name="updates_not_checked">Not checked yet</string>
+    <string name="updates_changelog_title">Changelog</string>
+    <string name="updates_daemon_pending_hint">A daemon or kernel probe update is pending. Reboot your device to finish applying it.</string>
+    <string name="updates_status_unofficial">Unofficial build; online update checks are skipped</string>
+    <string name="updates_checking">Checking for updates…</string>
+    <string name="updates_status_daemon_pending">Reboot required</string>
+    <string name="updates_last_checked">checked %1$s</string>
+    <string name="updates_badge_new">New version available</string>
+    <string name="updates_current_compare">Current: %1$s</string>
+    <string name="updates_downloading">Downloading %1$d%%</string>
+    <string name="updates_go">Update</string>
+    <string name="updates_ignore">Skip</string>
+    <string name="updates_later">Later</string>
+
+    <!-- About & Licenses -->
+    <string name="about_open_source_subtitle">Inspect open-source dependencies and full license texts</string>
+    <string name="licenses_backdrop_note">Real-time liquid glass backdrop sampling and optical rendering for Compose</string>
+    <string name="licenses_reicon_note">Iconography toolkit and vector rendering foundation</string>
+    <string name="licenses_androidx_note">Jetpack Compose, Lifecycle, Navigation, and AndroidX core libraries</string>
+    <string name="licenses_kotlin_note">Kotlin standard library, Coroutines, and async Flow runtime</string>
+    <string name="licenses_search_hint">Search library, author, or license</string>
+    <string name="licenses_empty">No matching open-source licenses</string>
+    <string name="licenses_author">Author: %1$s</string>
+    <string name="licenses_view_full">View full license</string>
+
+    <!-- Wake Chain (Today records) -->
+    <string name="ext_wakechain_today_expand_search">Search or filter target apps</string>
+    <string name="ext_wakechain_today_filter_empty">No matching records under current filter</string>
+    <string name="ext_wakechain_today_search_hint">Search app name or package</string>
+    <string name="ext_wakechain_records_search_hint">Search caller, component, or trigger</string>
+    <string name="ext_wakechain_direct_allowed">Precise allow rule created</string>
+    <string name="ext_wakechain_direct_blocked">Precise block rule created</string>
+    <string name="ext_wakechain_direct_allowed_tag">Chain allowed</string>
+    <string name="ext_wakechain_direct_blocked_tag">Chain blocked</string>
+    <string name="ext_wakechain_allow_chain">Allow chain</string>
+    <string name="ext_wakechain_block_chain">Block chain</string>
+    <string name="ext_wakechain_records_loaded">Loaded</string>
+    <string name="updates_check_failed">Check failed. Try again.</string>
+    <string name="ext_catalog_stale">Refresh failed. Showing the last catalog.</string>
+</resources>

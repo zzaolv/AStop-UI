@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="activity_audio">播放音频</string>
+    <string name="activity_location">定位</string>
+    <string name="activity_network">大流量传输</string>
+    <string name="activity_vpn">VPN</string>
+    <string name="activity_wallpaper">动态壁纸</string>
+    <string name="activity_projection">录屏或投屏</string>
+    <string name="activity_dependency">被前台应用使用</string>
+    <string name="activity_job">后台任务</string>
+    <string name="activity_autofill">自动填充</string>
+    <string name="activity_component">执行组件</string>
+    <string name="activity_more">%1$s 等 %2$d 项</string>
+    <string name="runtime_current_activity">当前活动</string>
+</resources>

@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="process_detail_kernel_adj">커널 회수 우선순위(oom_score_adj)</string>
+    <string name="process_detail_section_trend">추이</string>
+    <string name="process_detail_trend_cpu">CPU</string>
+    <string name="process_detail_trend_mem">메모리</string>
+    <string name="process_detail_trend_note">이 페이지를 연 시점부터 기록</string>
+    <string name="process_detail_mem_breakdown">메모리 구성</string>
+    <string name="process_detail_mem_pss">단독 및 비례 분배(PSS)</string>
+    <string name="process_detail_mem_shared">공유</string>
+    <string name="process_detail_mem_swap">스왑</string>
+</resources>

@@ -1,0 +1,40 @@
+name: ci
+on:
+  pull_request: {}
+  push:
+    branches: [main]
+concurrency:
+  group: ci-${{ github.ref }}
+  cancel-in-progress: true
+jobs:
+  icons:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+      # 生成脚本的单元测试，以及已提交图标源码与固定版本 Reicon 一致（校验 npm 完整性哈希）
+      - run: python3 -m unittest discover -s tools/icons -p 'test_*.py'
+      - run: python3 tools/icons/gen_icons.py --check
+  build:
+    name: build (${{ matrix.lane }})
+    runs-on: ubuntu-latest
+    strategy:
+      fail-fast: false
+      matrix:
+        include:
+          - lane: lint
+            tasks: spotlessCheck :designsystem:lint :app:lint
+            check_apk: false
+          - lane: test-and-apk
+            tasks: :designsystem:testDebugUnitTest :app:testDebugUnitTest :app:verifyRoborazziDebug :app:assembleDebug
+            check_apk: true
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+      - uses: actions/setup-java@d1374f8ac74474200d16ef8ecee22c7ae7a51880 # v6.3.0
+        with:
+          distribution: temurin
+          java-version: 21
+      - uses: gradle/actions/setup-gradle@8da46b539cd8fe6ab27ca75128919a18d757604c # v6.4.1
+      # CI 只用 Maven 上已发布的 core-sdk，依赖解析失败时直接报错。
+      - run: ./gradlew -Pastop.useLocalCore=false ${{ matrix.tasks }}
+      - if: matrix.check_apk
+        run: ./tools/check-apk.sh app/build/outputs/apk/debug/app-debug.apk

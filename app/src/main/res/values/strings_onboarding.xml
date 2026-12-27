@@ -1,0 +1,80 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- 首次启动引导（欢迎、隐私、状态说明、外观、环境、授权、完成）。 -->
+<resources>
+    <string name="onboarding_greeting_zh" translatable="false">你好</string>
+    <string name="onboarding_greeting_en" translatable="false">Hello</string>
+    <string name="onboarding_greeting_ja" translatable="false">こんにちは</string>
+    <string name="onboarding_greeting_ko" translatable="false">안녕하세요</string>
+    <string name="onboarding_greeting_tw" translatable="false">歡迎</string>
+    <string name="onboarding_next">下一步</string>
+    <string name="onboarding_back">上一步</string>
+    <string name="onboarding_skip">跳过</string>
+    <string name="onboarding_welcome_tagline">让后台应用安静下来，更省电、更省心</string>
+    <string name="onboarding_privacy_title">隐私与数据</string>
+    <string name="onboarding_privacy_intro">先说清楚 AStop 会用到什么、保存什么。</string>
+    <string name="onboarding_privacy_needs">AStop 会用到</string>
+    <string name="onboarding_privacy_root_title">root 权限</string>
+    <string name="onboarding_privacy_root_body">用来冻结和解冻应用，只在本机使用。</string>
+    <string name="onboarding_privacy_module_title">LSPosed 模块</string>
+    <string name="onboarding_privacy_module_body">在系统中感知应用状态，让冻结更及时。</string>
+    <string name="onboarding_privacy_local_title">数据留在本机</string>
+    <string name="onboarding_privacy_local_body">所有配置和使用数据只保存在这台设备上。</string>
+    <string name="onboarding_privacy_license_title">授权校验</string>
+    <string name="onboarding_privacy_license_body">只发送匿名的设备标识和你输入的订单号或授权码。</string>
+    <string name="onboarding_privacy_account_title">云账号（可选）</string>
+    <string name="onboarding_privacy_account_body">只有登录后才会同步备份；不登录不会上传任何内容。</string>
+    <string name="onboarding_privacy_choices">你的选择</string>
+    <string name="onboarding_privacy_usage">记录使用数据（用于用量统计）</string>
+    <string name="onboarding_privacy_agree">我已阅读并同意</string>
+    <string name="onboarding_privacy_agree_hint">同意后才能继续</string>
+    <string name="onboarding_status_title">状态说明</string>
+    <string name="onboarding_status_intro">在应用列表里你会看到这些状态。</string>
+    <string name="onboarding_status_frozen_hint">已被冻结，不占用 CPU；回到前台时自动解冻。</string>
+    <string name="onboarding_status_countdown_hint">已退到后台，几秒后就会被冻结。</string>
+    <string name="onboarding_status_observing_hint">刚退到后台，正在确认它是否还在使用。</string>
+    <string name="onboarding_status_foreground_hint">正在屏幕上使用，不会被冻结。</string>
+    <string name="onboarding_status_exempt_title">豁免 / 关键应用</string>
+    <string name="onboarding_status_exempt_hint">不会被冻结：你设为豁免的应用，以及系统关键应用。</string>
+    <string name="onboarding_status_paused_title">暂停冻结</string>
+    <string name="onboarding_status_paused_hint">暂时不冻结，原因消失后自动继续。</string>
+    <string name="onboarding_appearance_title">外观</string>
+    <string name="onboarding_appearance_intro">选一个喜欢的样子，之后可以在设置里随时调整。</string>
+    <string name="onboarding_appearance_probe_hint">检测到本机图形性能有限，已为你选用更流畅的卡片风格，可随时改回液态玻璃。</string>
+    <string name="onboarding_appearance_later_hint">图片和视频背景可以稍后在设置中选择。</string>
+    <string name="onboarding_env_title">环境就绪</string>
+    <string name="onboarding_env_intro">AStop 需要下面几项都就绪才能工作。</string>
+    <string name="onboarding_env_root">root 权限</string>
+    <string name="onboarding_env_module">开机模块</string>
+    <string name="onboarding_env_daemon">守护进程</string>
+    <string name="onboarding_env_lsposed">LSPosed</string>
+    <string name="onboarding_env_scope">作用域</string>
+    <string name="onboarding_env_probe">系统探针</string>
+    <string name="onboarding_env_row_done">已就绪</string>
+    <string name="onboarding_env_row_pending">等待前面的步骤</string>
+    <string name="onboarding_env_connecting">正在连接…</string>
+    <string name="onboarding_env_ready">环境已就绪，可以继续。</string>
+    <string name="onboarding_env_degraded">环境已就绪，部分功能暂不可用，进入后可在首页查看。</string>
+    <string name="onboarding_env_blocked_hint">完成上面的步骤后才能继续。</string>
+    <string name="onboarding_env_next_later">稍后重启，先继续</string>
+    <string name="onboarding_env_later_hint">重启设备后全部功能才会完全生效，主页会继续提醒你。</string>
+    <string name="onboarding_env_state_done">已完成</string>
+    <string name="onboarding_env_state_working">进行中</string>
+    <string name="onboarding_env_state_problem">需要处理</string>
+    <string name="onboarding_env_state_pending">等待中</string>
+    <string name="onboarding_license_title">授权</string>
+    <string name="onboarding_license_intro">激活后可使用全部功能；也可以先跳过，之后在设置中完成。</string>
+    <string name="onboarding_license_authorized_hint">已授权，直接继续即可。</string>
+    <string name="onboarding_license_elsewhere">此授权已在其他设备使用，可稍后在“设置 › 授权”中选择转移或作为副设备。</string>
+    <string name="onboarding_finish_title">一切就绪</string>
+    <string name="onboarding_finish_intro">这些都可以随时在设置中修改。</string>
+    <string name="onboarding_finish_env">运行环境</string>
+    <string name="onboarding_finish_env_ready">守护进程与系统模块已就绪</string>
+    <string name="onboarding_finish_env_degraded">部分功能暂不可用，可在首页查看</string>
+    <string name="onboarding_finish_env_later">重启设备后完全生效</string>
+    <string name="onboarding_finish_env_blocked">尚未完成，主页顶部会提醒你继续</string>
+    <string name="onboarding_finish_license">授权</string>
+    <string name="onboarding_finish_license_none">尚未授权，可随时在设置中激活</string>
+    <string name="onboarding_finish_usage">使用数据</string>
+    <string name="onboarding_finish_usage_on">记录，只保存在本机</string>
+    <string name="onboarding_finish_usage_off">不记录</string>
+</resources>

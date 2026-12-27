@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- 扩展 tab 与扩展中心的文案。 -->
+<resources>
+    <string name="ext_none_running">还没有运行中的扩展</string>
+    <string name="ext_none_running_body">在扩展中心安装并启用后，会显示在这里。</string>
+    <string name="ext_go_center">去扩展中心</string>
+    <string name="ext_installed_empty">还没有安装扩展。</string>
+    <string name="ext_available">可下载</string>
+    <string name="ext_update">更新</string>
+    <string name="ext_update_to">可更新至版本 %1$s</string>
+</resources>

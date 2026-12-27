@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="setup_connecting_title">데몬에 연결하는 중</string>
+    <string name="setup_connecting_body">데몬에 다시 연결하는 중입니다. 보통 몇 초면 끝납니다.</string>
+    <string name="status_banner_connecting">데몬에 연결하는 중…</string>
+    <string name="status_banner_daemon_stopped">데몬이 실행 중이 아닙니다</string>
+    <string name="status_banner_no_root">root 권한이 없습니다</string>
+    <string name="status_banner_root_denied">root 권한이 거부되었습니다</string>
+    <string name="status_banner_unsupported">지원되지 않는 기기입니다</string>
+    <string name="status_banner_module_missing">부팅 모듈이 설치되지 않았습니다</string>
+    <string name="status_banner_module_outdated">부팅 모듈 업데이트가 필요합니다</string>
+    <string name="status_banner_pending_reboot">재부팅 후 적용</string>
+    <string name="status_banner_daemon_updating">데몬 업데이트 중</string>
+    <string name="status_banner_lsposed_missing">LSPosed를 찾을 수 없습니다</string>
+    <string name="status_banner_scope_missing">LSPosed 범위가 선택되지 않았습니다</string>
+    <string name="status_banner_controller_other">다른 앱이 제어 중입니다</string>
+    <string name="status_banner_tap_cd">탭하여 복구</string>
+    <string name="tab_core">코어</string>
+    <string name="core_apps_title">앱 설정</string>
+    <string name="core_apps_summary">실행 중 %1$d · 동결 %2$d · 포그라운드 %3$d</string>
+    <string name="core_apps_summary_empty">앱별 동결 및 백그라운드 정책 관리</string>
+    <string name="core_events_view_all">모두 보기</string>
+    <string name="ext_center_title">확장 센터</string>
+    <string name="diag_detail_title">진단 상세</string>
+    <string name="account_avatar_cd">계정 센터</string>
+</resources>

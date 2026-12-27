@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="apps_filter_count">%1$s %2$d</string>
+    <string name="apps_user_badge">User %1$d</string>
+    <string name="apps_status_freeze_in">%1$s · freezes in %2$d s</string>
+    <string name="apps_status_hold">%1$s · %2$s</string>
+    <string name="app_cfg_section_wake">Wake</string>
+    <string name="app_cfg_section_freeze">Freezing</string>
+    <string name="app_cfg_process_more">More processes (%1$d)</string>
+    <string name="app_cfg_process_less">Collapse</string>
+    <string name="app_cfg_policy_link">Linked</string>
+    <string name="app_cfg_more_details">More details</string>
+</resources>

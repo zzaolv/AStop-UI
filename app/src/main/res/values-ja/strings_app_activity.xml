@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="activity_audio">音声再生</string>
+    <string name="activity_location">位置情報</string>
+    <string name="activity_network">大容量通信</string>
+    <string name="activity_vpn">VPN</string>
+    <string name="activity_wallpaper">ライブ壁紙</string>
+    <string name="activity_projection">画面録画・キャスト</string>
+    <string name="activity_dependency">フォアグラウンドアプリが使用中</string>
+    <string name="activity_job">バックグラウンド処理</string>
+    <string name="activity_autofill">自動入力</string>
+    <string name="activity_component">コンポーネント実行</string>
+    <string name="activity_more">%1$s ほか %2$d 件</string>
+    <string name="runtime_current_activity">現在のアクティビティ</string>
+</resources>

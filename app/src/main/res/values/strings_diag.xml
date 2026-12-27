@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="diag_last_check">上次检查 %1$s</string>
+    <string name="diag_checking">检查中…</string>
+    <string name="diag_probes_value">%1$d/%2$d 已连接</string>
+    <string name="diag_ext_running_value">%1$d 个运行中</string>
+    <string name="diag_db_value_idle">检查</string>
+    <string name="diag_checks_view_all">查看全部（%1$d 项）</string>
+    <string name="diag_section_not_found">没有找到这个诊断项</string>
+    <string name="diag_daemon_pending_text">新版守护进程已就绪，将在下次息屏时切换，也可以现在完成。</string>
+    <string name="diag_kernel_explain_none">守护进程未连接，暂时无法获取事件源。</string>
+    <string name="diag_kernel_explain_auto">自动选择当前设备上最合适的事件源。</string>
+    <string name="diag_kernel_explain_ebpf">使用 AStop 自带的 eBPF 程序接收内核事件，响应最快。</string>
+    <string name="diag_kernel_explain_rekernel">通过 Re:Kernel 模块接收内核事件。</string>
+    <string name="diag_kernel_explain_hook">通过系统挂钩获取事件，部分功能可能受限。</string>
+    <string name="diag_kernel_explain_off">未启用内核事件，部分功能受限。</string>
+    <string name="diag_kernel_missing">缺失的能力</string>
+    <string name="diag_checks_empty">没有检查项</string>
+    <string name="diag_export_unsupported">当前版本暂不支持导出诊断包</string>
+</resources>

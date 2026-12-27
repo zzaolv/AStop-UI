@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="pg5_events_title">App events</string>
+    <string name="pg5_usage_title">App usage</string>
+    <string name="pg5_open_runtime">Runtime details</string>
+    <string name="pg5_usage_launches">Launches</string>
+    <string name="pg5_usage_notifications">Notifications</string>
+    <string name="pg5_usage_wakeups">Wakeups</string>
+    <string name="pg5_usage_frozen">Frozen time</string>
+    <string name="pg5_usage_sessions">Sessions</string>
+    <string name="pg5_sessions_capped">Too many sessions; showing the most recent ones</string>
+    <string name="pg5_session_range">%1$s – %2$s</string>
+</resources>

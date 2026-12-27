@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="diag_summary_ok">Everything is OK</string>
+    <string name="diag_summary_daemon_down">Daemon unreachable</string>
+    <plurals name="diag_summary_issues">
+        <item quantity="one">%1$d item needs attention</item>
+        <item quantity="other">%1$d items need attention</item>
+    </plurals>
+</resources>

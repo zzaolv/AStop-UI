@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="setup_connecting_title">正在连接守护进程</string>
+    <string name="setup_connecting_body">正在重新连接守护进程，通常几秒内即可完成。</string>
+    <string name="status_banner_connecting">正在连接守护进程…</string>
+    <string name="status_banner_daemon_stopped">守护进程未运行</string>
+    <string name="status_banner_no_root">未获得 root 权限</string>
+    <string name="status_banner_root_denied">root 授权被拒绝</string>
+    <string name="status_banner_unsupported">设备不受支持</string>
+    <string name="status_banner_module_missing">开机模块未安装</string>
+    <string name="status_banner_module_outdated">开机模块需要更新</string>
+    <string name="status_banner_pending_reboot">重启后生效</string>
+    <string name="status_banner_daemon_updating">守护进程更新中</string>
+    <string name="status_banner_lsposed_missing">未检测到 LSPosed</string>
+    <string name="status_banner_scope_missing">LSPosed 作用域未勾选</string>
+    <string name="status_banner_controller_other">已由其他应用控制</string>
+    <string name="status_banner_tap_cd">点按修复</string>
+    <string name="tab_core">核心</string>
+    <string name="core_apps_title">应用配置</string>
+    <string name="core_apps_summary">运行 %1$d · 冻结 %2$d · 前台 %3$d</string>
+    <string name="core_apps_summary_empty">管理每个应用的冻结与后台策略</string>
+    <string name="core_events_view_all">查看全部</string>
+    <string name="ext_center_title">扩展中心</string>
+    <string name="diag_detail_title">诊断详情</string>
+    <string name="account_avatar_cd">账号中心</string>
+</resources>

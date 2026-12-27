@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="account_center_title">帳戶中心</string>
+    <string name="account_center_account">帳戶</string>
+    <string name="account_login_register">登入 / 註冊</string>
+    <string name="account_login_register_hint">登入後可使用雲端備份</string>
+    <string name="account_center_backup_row">備份與還原</string>
+    <string name="license_days_left">剩餘 %1$d 天</string>
+    <string name="license_grace_badge">寬限期</string>
+    <string name="license_busy_title">正在啟用…</string>
+    <string name="license_buy">購買</string>
+</resources>

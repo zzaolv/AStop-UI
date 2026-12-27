@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="process_detail_kernel_adj">カーネル回収優先度（oom_score_adj）</string>
+    <string name="process_detail_section_trend">推移</string>
+    <string name="process_detail_trend_cpu">CPU</string>
+    <string name="process_detail_trend_mem">メモリ</string>
+    <string name="process_detail_trend_note">このページを開いた時点から記録</string>
+    <string name="process_detail_mem_breakdown">メモリ内訳</string>
+    <string name="process_detail_mem_pss">専有と按分（PSS）</string>
+    <string name="process_detail_mem_shared">共有</string>
+    <string name="process_detail_mem_swap">スワップ</string>
+</resources>

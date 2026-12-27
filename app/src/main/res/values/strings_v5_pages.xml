@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="pg5_events_title">应用事件</string>
+    <string name="pg5_usage_title">应用使用</string>
+    <string name="pg5_open_runtime">运行详情</string>
+    <string name="pg5_usage_launches">启动</string>
+    <string name="pg5_usage_notifications">通知</string>
+    <string name="pg5_usage_wakeups">唤醒</string>
+    <string name="pg5_usage_frozen">冻结时长</string>
+    <string name="pg5_usage_sessions">使用记录</string>
+    <string name="pg5_sessions_capped">记录较多，只显示最近的部分</string>
+    <string name="pg5_session_range">%1$s – %2$s</string>
+</resources>

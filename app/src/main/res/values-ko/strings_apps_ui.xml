@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="apps_ui_loading">불러오는 중</string>
+    <string name="apps_ui_search">검색</string>
+    <string name="apps_ui_more">더보기</string>
+    <string name="apps_ui_critical_notice">핵심 앱은 항상 예외 처리됩니다. 변경하려면 오른쪽 위 설정에서 \'핵심 앱\'을 끄세요.</string>
+</resources>

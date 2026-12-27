@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- 引导页失败原因与详情区文案。 -->
+<resources>
+    <string name="setup_err_root_unavailable">Couldn\'t get root access. Grant it in your root manager and try again.</string>
+    <string name="setup_err_root_manager_ambiguous">Multiple root managers were found. Tap \"Choose root manager\" to pick one.</string>
+    <string name="setup_err_root_manager_unknown">Couldn\'t identify the root manager. Tap \"Choose root manager\" to pick it manually.</string>
+    <string name="setup_err_magisk_too_old">Your Magisk version is too old. Update it before installing the module.</string>
+    <string name="setup_err_module_install_failed">Module installation failed.</string>
+    <string name="setup_err_daemon_asset_missing">The app package is missing the daemon files. Reinstall AStop.</string>
+    <string name="setup_err_daemon_signature_invalid">The daemon files failed verification. Reinstall AStop.</string>
+    <string name="setup_err_daemon_deploy_failed">Daemon deployment failed.</string>
+    <string name="setup_err_daemon_not_ready">The daemon started but never became ready.</string>
+    <string name="setup_err_daemon_handshake_failed">Handshake with the daemon failed.</string>
+    <string name="setup_err_daemon_version_mismatch">The daemon version doesn\'t match the app. Deploy it again.</string>
+    <string name="setup_err_controller_other">Another controller is already running. You can take it over.</string>
+    <string name="setup_err_controller_register_failed">Registering the controller failed.</string>
+    <string name="setup_err_take_over_failed">Taking over the controller failed.</string>
+    <string name="setup_err_lsposed_missing">LSPosed wasn\'t found. Install and enable it, then check again.</string>
+    <string name="setup_err_scope_denied">LSPosed denied the scope request. Select the scope manually in LSPosed.</string>
+    <string name="setup_err_scope_failed">Requesting the scope failed.</string>
+    <string name="setup_err_unknown">The operation couldn\'t be completed (reason: %1$s).</string>
+    <string name="setup_err_detail_show">Show details</string>
+    <string name="setup_err_detail_hide">Hide details</string>
+    <string name="setup_err_detail_copy">Copy</string>
+</resources>

@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="about_thanks">特別鳴謝：Backdrop、Reicon</string>
+    <string name="about_docs">使用說明</string>
+    <string name="about_feedback">問題回報</string>
+    <string name="about_current_version">目前版本</string>
+    <string name="about_developer">開發者</string>
+    <string name="about_other">其他</string>
+    <string name="about_changelog">更新日誌</string>
+    <string name="about_changelog_subtitle">檢視版本歷史與變更說明</string>
+    <string name="about_open_failed">無法開啟連結</string>
+</resources>

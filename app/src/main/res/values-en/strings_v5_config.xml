@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="cfg5_critical_locked">The system treats this app as critical, so it can\'t be changed.</string>
+    <string name="cfg5_critical_switch">Critical app</string>
+    <string name="cfg5_critical_locked_hint">Core system app; can\'t be changed</string>
+    <string name="cfg5_critical_overridden">Set manually</string>
+    <string name="cfg5_synthetic_hint">Hasn\'t run yet. Showing default settings; changes take effect immediately.</string>
+    <string name="cfg5_critical_notice">Critical apps are always exempt. Turn off the switch above to configure.</string>
+    <string name="cfg5_reset_text">This app\'s mode, options, sub-process policies and manual critical setting all return to their defaults.</string>
+</resources>

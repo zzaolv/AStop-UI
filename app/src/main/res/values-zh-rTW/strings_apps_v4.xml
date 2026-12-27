@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="running_title">正在執行 (%1$d)</string>
+    <string name="running_scope_third_party">第三方應用程式</string>
+    <string name="running_scope_system">系統應用程式</string>
+    <string name="running_scope_all">全部應用程式</string>
+    <string name="running_section_uncached">未快取</string>
+    <string name="running_section_cached">快取中</string>
+    <string name="running_empty">沒有正在執行的應用程式</string>
+    <string name="running_status_prefix">狀態：%1$s</string>
+    <string name="running_status_frozen_for">%1$s（已凍結 %2$s）</string>
+    <string name="running_mech_manager">管理器凍結</string>
+    <string name="running_mech_uid">UID 凍結</string>
+    <string name="running_mech_millet">Millet</string>
+    <string name="running_mech_hans">Hans</string>
+    <string name="running_mech_signal">訊號暫停</string>
+    <string name="running_mech_pending">待確認</string>
+    <string name="running_frozen_duration">已凍結 %1$s</string>
+    <string name="running_recovering">恢復中</string>
+    <string name="running_reclaim_freed">−%1$s</string>
+    <string name="running_card_title">正在執行</string>
+    <string name="running_card_empty">檢視正在執行的應用程式與資源佔用</string>
+    <string name="core_apps_config_summary">共 %1$d · 凍結 %2$d · 豁免 %3$d · 關鍵 %4$d</string>
+    <string name="config_show_system">顯示系統應用程式</string>
+    <string name="runtime_behavior">行為</string>
+    <string name="runtime_memory_management">記憶體管理</string>
+    <string name="runtime_events">即時事件</string>
+    <string name="runtime_freeze_mechanism">凍結機制</string>
+    <string name="runtime_process_policy">子行程策略</string>
+    <string name="runtime_process_detail">行程詳情</string>
+    <string name="runtime_process_active">正常執行</string>
+</resources>

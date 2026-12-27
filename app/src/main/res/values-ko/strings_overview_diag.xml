@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="diag_summary_ok">모두 정상입니다</string>
+    <string name="diag_summary_daemon_down">데몬에 연결할 수 없습니다</string>
+    <plurals name="diag_summary_issues">
+        <item quantity="other">확인이 필요한 항목 %1$d개</item>
+    </plurals>
+</resources>

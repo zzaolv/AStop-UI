@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- 最近事件页与使用统计页。 -->
+<resources>
+    <string name="events_title">Recent events</string>
+    <string name="events_filter_all">All</string>
+    <string name="events_filter_freeze">Frozen</string>
+    <string name="events_filter_unfreeze">Unfrozen</string>
+    <string name="events_filter_ended">Process ended</string>
+    <string name="events_filter_paused">Freezing paused</string>
+    <string name="events_view_by_app">By app</string>
+    <string name="events_view_timeline">Timeline</string>
+    <string name="events_count">%1$d events</string>
+    <string name="events_day_today">Today</string>
+    <string name="events_day_yesterday">Yesterday</string>
+    <string name="events_empty_filtered">No matching records</string>
+    <string name="events_end">No more records</string>
+    <string name="usage_page_title">Usage</string>
+    <string name="usage_cd_settings">Usage data settings</string>
+    <string name="usage_open_settings">Open settings</string>
+    <string name="usage_range_today">Today</string>
+    <string name="usage_range_7d">7 days</string>
+    <string name="usage_range_30d">30 days</string>
+    <string name="usage_total_title">Total usage time</string>
+    <string name="usage_sessions_count">%1$d sessions</string>
+    <string name="usage_sessions_capped">Over %1$d sessions</string>
+    <string name="usage_daily_title">Daily usage</string>
+    <string name="usage_chart_cd">Bar chart of daily usage over the last %1$d days</string>
+    <string name="usage_ranking_title">App ranking</string>
+    <string name="usage_range_empty">No usage recorded in this period</string>
+    <string name="usage_load_failed">Couldn\u2019t load usage data</string>
+    <string name="usage_pending_hint">Usage stats aren\u2019t ready yet after a reboot; recent usage data will appear shortly</string>
+</resources>

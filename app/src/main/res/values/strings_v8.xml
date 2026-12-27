@@ -1,0 +1,68 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- 通用确认与状态 -->
+    <string name="action_confirm_delete">确认删除</string>
+    <string name="running_badge_freeze_in">%1$d 秒后冻结</string>
+
+    <!-- 购买授权 -->
+    <string name="purchase_pricing_title">AStop 专业授权</string>
+    <string name="purchase_badge_lifetime">一次买断</string>
+    <string name="purchase_no_refund_hint">授权与账号绑定，虚拟数字商品激活后不支持退款。</string>
+    <string name="purchase_payment_title">扫码付款</string>
+    <string name="purchase_payment_hint">请保存收款码并在支付宝或微信中扫码转账，并务必备注您的账号邮箱。</string>
+    <string name="purchase_method_alipay">支付宝</string>
+    <string name="purchase_method_wechat">微信支付</string>
+    <string name="purchase_scan_alipay">打开支付宝「扫一扫」完成付款</string>
+    <string name="purchase_scan_wechat">打开微信「扫一扫」完成付款</string>
+    <string name="purchase_save_qr">保存收款码到相册</string>
+    <string name="purchase_qr_saved">收款码已保存到相册</string>
+    <string name="purchase_qr_save_failed">保存失败，请检查相册权限后重试</string>
+    <string name="purchase_how_to_activate">激活步骤</string>
+    <string name="purchase_step_1_title">完成转账并备注账号</string>
+    <string name="purchase_step_1_body">付款时请在转账备注中填写您的 AStop 注册账号或邮箱，方便核对发码。</string>
+    <string name="purchase_step_2_title">获取激活码并完成激活</string>
+    <string name="purchase_step_2_body">付款截图请发送至 %1$s，收到激活码后返回授权页输入即可立即生效。</string>
+    <string name="purchase_copy_email">复制支持邮箱</string>
+    <string name="purchase_email_copied">已复制支持邮箱</string>
+
+    <!-- 检查更新 -->
+    <string name="updates_not_checked">尚未检查</string>
+    <string name="updates_changelog_title">更新日志</string>
+    <string name="updates_daemon_pending_hint">守护进程或内核探针已有待生效更新，建议重启设备以完成切换。</string>
+    <string name="updates_status_unofficial">非官方渠道构建，已跳过在线更新检查</string>
+    <string name="updates_checking">正在检查更新…</string>
+    <string name="updates_status_daemon_pending">待重启生效</string>
+    <string name="updates_last_checked">检查成功: %1$s</string>
+    <string name="updates_badge_new">发现新版本</string>
+    <string name="updates_current_compare">当前版本: %1$s</string>
+    <string name="updates_downloading">正在下载 %1$d%%</string>
+    <string name="updates_go">去更新</string>
+    <string name="updates_ignore">不再提醒</string>
+    <string name="updates_later">稍后</string>
+
+    <!-- 关于与开源许可 -->
+    <string name="about_open_source_subtitle">查看所依赖开源组件的协议声明与全文</string>
+    <string name="licenses_backdrop_note">Compose 实时液态玻璃采样与光学渲染引擎</string>
+    <string name="licenses_reicon_note">AStop 图标系统与矢量绘制基础库</string>
+    <string name="licenses_androidx_note">Jetpack Compose、Lifecycle、Navigation 与基础框架组件</string>
+    <string name="licenses_kotlin_note">Kotlin 标准库、协程与异步数据流运行时</string>
+    <string name="licenses_search_hint">搜索组件名称、作者或协议类型</string>
+    <string name="licenses_empty">没有匹配的开源许可项</string>
+    <string name="licenses_author">作者：%1$s</string>
+    <string name="licenses_view_full">查看完整协议</string>
+
+    <!-- 应用唤醒链路（今日记录） -->
+    <string name="ext_wakechain_today_expand_search">搜索或筛选目标应用</string>
+    <string name="ext_wakechain_today_filter_empty">当前筛选条件下没有记录</string>
+    <string name="ext_wakechain_today_search_hint">搜索应用名称或包名</string>
+    <string name="ext_wakechain_records_search_hint">搜索调用方、组件名或触发动作</string>
+    <string name="ext_wakechain_direct_allowed">已创建精确放行规则</string>
+    <string name="ext_wakechain_direct_blocked">已创建精确拦截规则</string>
+    <string name="ext_wakechain_direct_allowed_tag">已放行此链路</string>
+    <string name="ext_wakechain_direct_blocked_tag">已拦截此链路</string>
+    <string name="ext_wakechain_allow_chain">放行此链路</string>
+    <string name="ext_wakechain_block_chain">拦截此链路</string>
+    <string name="ext_wakechain_records_loaded">已加载</string>
+    <string name="updates_check_failed">检查失败，请重试</string>
+    <string name="ext_catalog_stale">目录刷新失败，显示上次获取的结果</string>
+</resources>

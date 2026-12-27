@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="process_detail_kernel_adj">核心回收優先順序（oom_score_adj）</string>
+    <string name="process_detail_section_trend">趨勢</string>
+    <string name="process_detail_trend_cpu">CPU</string>
+    <string name="process_detail_trend_mem">記憶體</string>
+    <string name="process_detail_trend_note">從開啟本頁開始記錄</string>
+    <string name="process_detail_mem_breakdown">記憶體組成</string>
+    <string name="process_detail_mem_pss">獨佔與分攤（PSS）</string>
+    <string name="process_detail_mem_shared">共用</string>
+    <string name="process_detail_mem_swap">交換</string>
+</resources>

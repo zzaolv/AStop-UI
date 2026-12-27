@@ -1,0 +1,103 @@
+// 自动生成，勿手改。
+// 来源：reicon 1.2.5（MIT），完整性 sha512-2I7zqhdNftyIO4FFv8Txy168gFIvy5qOO56zHlLNl1cyBmt6fy41LM8k+566epgcJN2pJd1Wk9TA+CXUZszUNA==
+// 生成命令：python tools/icons/gen_icons.py
+// Reicon 图标：Database
+
+package com.zeaolv.astop.designsystem.icon.generated
+
+import androidx.compose.ui.graphics.Color
+import androidx.compose.ui.graphics.PathFillType
+import androidx.compose.ui.graphics.SolidColor
+import androidx.compose.ui.graphics.StrokeCap
+import androidx.compose.ui.graphics.StrokeJoin
+import androidx.compose.ui.graphics.vector.ImageVector
+import androidx.compose.ui.graphics.vector.PathParser
+import androidx.compose.ui.unit.dp
+
+internal fun buildDatabaseOutline(): ImageVector =
+    ImageVector.Builder(
+        name = "database.outline",
+        defaultWidth = 24.dp,
+        defaultHeight = 24.dp,
+        viewportWidth = 24f,
+        viewportHeight = 24f,
+    )
+        .addPath(
+            pathData = PathParser().parsePathString("M3.25 6C3.25 4.45831 4.48029 3.26447 6.00774 2.50075" +
+                    "C7.58004 1.7146 9.69967 1.25 12 1.25" +
+                    "C14.3003 1.25 16.42 1.7146 17.9923 2.50075" +
+                    "C19.5197 3.26447 20.75 4.45831 20.75 6V18" +
+                    "C20.75 19.5417 19.5197 20.7355 17.9923 21.4992" +
+                    "C16.42 22.2854 14.3003 22.75 12 22.75" +
+                    "C9.69967 22.75 7.58004 22.2854 6.00774 21.4992" +
+                    "C4.48029 20.7355 3.25 19.5417 3.25 18V6ZM4.75 6" +
+                    "C4.75 5.33255 5.31057 4.52639 6.67856 3.84239" +
+                    "C8.00168 3.18083 9.88205 2.75 12 2.75" +
+                    "C14.118 2.75 15.9983 3.18083 17.3214 3.84239" +
+                    "C18.6894 4.52639 19.25 5.33255 19.25 6" +
+                    "C19.25 6.66745 18.6894 7.47361 17.3214 8.15761" +
+                    "C15.9983 8.81917 14.118 9.25 12 9.25" +
+                    "C9.88205 9.25 8.00168 8.81917 6.67856 8.15761" +
+                    "C5.31057 7.47361 4.75 6.66745 4.75 6ZM4.75 18" +
+                    "C4.75 18.6674 5.31057 19.4736 6.67856 20.1576" +
+                    "C8.00168 20.8192 9.88205 21.25 12 21.25" +
+                    "C14.118 21.25 15.9983 20.8192 17.3214 20.1576" +
+                    "C18.6894 19.4736 19.25 18.6674 19.25 18V14.7072" +
+                    "C18.8733 15.0077 18.4459 15.2724 17.9923 15.4992" +
+                    "C16.42 16.2854 14.3003 16.75 12 16.75" +
+                    "C9.69967 16.75 7.58004 16.2854 6.00774 15.4992" +
+                    "C5.55414 15.2724 5.12675 15.0077 4.75 14.7072V18ZM19.25 8.70722" +
+                    "V12C19.25 12.6674 18.6894 13.4736 17.3214 14.1576" +
+                    "C15.9983 14.8192 14.118 15.25 12 15.25" +
+                    "C9.88205 15.25 8.00168 14.8192 6.67856 14.1576" +
+                    "C5.31057 13.4736 4.75 12.6674 4.75 12V8.70722" +
+                    "C5.12675 9.00772 5.55414 9.27245 6.00774 9.49925" +
+                    "C7.58004 10.2854 9.69967 10.75 12 10.75" +
+                    "C14.3003 10.75 16.42 10.2854 17.9923 9.49925" +
+                    "C18.4459 9.27245 18.8733 9.00772 19.25 8.70722Z").toNodes(),
+            pathFillType = PathFillType.EvenOdd,
+            fill = SolidColor(Color.Black),
+        )
+        .build()
+
+internal fun buildDatabaseFilled(): ImageVector =
+    ImageVector.Builder(
+        name = "database.filled",
+        defaultWidth = 24.dp,
+        defaultHeight = 24.dp,
+        viewportWidth = 24f,
+        viewportHeight = 24f,
+    )
+        .addPath(
+            pathData = PathParser().parsePathString("M20 18C20 20.2091 16.4183 22 12 22C7.58172 22 4 20.2091 4 18" +
+                    "V13.974C4.50221 14.5906 5.21495 15.1029 6.00774 15.4992" +
+                    "C7.58004 16.2854 9.69967 16.75 12 16.75" +
+                    "C14.3003 16.75 16.42 16.2854 17.9923 15.4992" +
+                    "C18.7851 15.1029 19.4978 14.5906 20 13.974V18Z").toNodes(),
+            fill = SolidColor(Color.Black),
+        )
+        .addPath(
+            pathData = PathParser().parsePathString("M12 10.75C14.3003 10.75 16.42 10.2854 17.9923 9.49925" +
+                    "C18.7851 9.10285 19.4978 8.59059 20 7.97397V12" +
+                    "C20 12.5 18.2143 13.5911 17.3214 14.1576" +
+                    "C15.9983 14.8192 14.118 15.25 12 15.25" +
+                    "C9.88205 15.25 8.00168 14.8192 6.67856 14.1576" +
+                    "C5.5 13.5683 4 12.5 4 12V7.97397" +
+                    "C4.50221 8.59059 5.21495 9.10285 6.00774 9.49925" +
+                    "C7.58004 10.2854 9.69967 10.75 12 10.75Z").toNodes(),
+            fill = SolidColor(Color.Black),
+        )
+        .addPath(
+            pathData = PathParser().parsePathString("M17.3214 8.15761C15.9983 8.81917 14.118 9.25 12 9.25" +
+                    "C9.88205 9.25 8.00168 8.81917 6.67856 8.15761" +
+                    "C6.16384 7.95596 5.00637 7.31492 4.2015 6.27935" +
+                    "C4.06454 6.10313 4.00576 5.87853 4.03988 5.65798" +
+                    "C4.06283 5.50969 4.0948 5.35695 4.13578 5.26226" +
+                    "C4.82815 3.40554 8.0858 2 12 2" +
+                    "C15.9142 2 19.1718 3.40554 19.8642 5.26226" +
+                    "C19.9052 5.35695 19.9372 5.50969 19.9601 5.65798" +
+                    "C19.9942 5.87853 19.9355 6.10313 19.7985 6.27935" +
+                    "C18.9936 7.31492 17.8362 7.95596 17.3214 8.15761Z").toNodes(),
+            fill = SolidColor(Color.Black),
+        )
+        .build()

@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="apps_filter_count">%1$s %2$d</string>
+    <string name="apps_user_badge">用户 %1$d</string>
+    <string name="apps_status_freeze_in">%1$s · %2$d 秒后冻结</string>
+    <string name="apps_status_hold">%1$s · %2$s</string>
+    <string name="app_cfg_section_wake">唤醒</string>
+    <string name="app_cfg_section_freeze">冻结行为</string>
+    <string name="app_cfg_process_more">更多进程（%1$d）</string>
+    <string name="app_cfg_process_less">收起</string>
+    <string name="app_cfg_policy_link">联动</string>
+    <string name="app_cfg_more_details">更多详情</string>
+</resources>

@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="home_running_group_active">Active</string>
+    <string name="home_running_procs">%1$d procs</string>
+    <string name="home_running_more">+%1$d</string>
+    <string name="home_kernel_unknown">Unknown</string>
+    <string name="home_kernel_astop">AStop</string>
+    <string name="home_kernel_rekernel">ReKernel</string>
+    <string name="home_kernel_hans">Hans</string>
+    <string name="home_kernel_millet">Millet</string>
+    <string name="home_kernel_vivo">vivo</string>
+    <string name="home_channel_binder">Binder</string>
+    <string name="home_channel_uds">UDS</string>
+    <string name="home_channel_tcp">TCP</string>
+    <string name="home_conn_connected">Connected</string>
+    <string name="home_conn_disconnected">Not connected</string>
+    <string name="home_kernel_subtitle">%1$s · %2$s</string>
+    <string name="home_kernel_mode_ebpf">Embedded eBPF</string>
+    <string name="home_kernel_mode_netlink">Netlink</string>
+    <string name="home_kernel_mode_hook">System Hook</string>
+    <string name="home_daemon_channel">Daemon IPC</string>
+    <string name="home_system_title">System info</string>
+    <string name="home_android_version">Android version</string>
+    <string name="home_android_value">%1$s (API %2$d)</string>
+    <string name="home_kernel_version">Kernel version</string>
+    <string name="home_kernel_copied">Copied</string>
+    <string name="home_metric_mem_main">RAM %.0f%%</string>
+    <string name="home_metric_mem_swap">Swap %.0f%%</string>
+    <string name="running_non_cached">Not cached</string>
+</resources>

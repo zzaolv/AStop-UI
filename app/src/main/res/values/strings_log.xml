@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- 核心（守护进程）写入的用户日志文案，键见 ui/common/LogText.kt。 -->
+<resources>
+    <string name="log_circuit_breaker_suspended">该应用冻结过于频繁，已暂时停止冻结</string>
+    <string name="log_circuit_breaker_resumed">已恢复对该应用的冻结</string>
+    <string name="log_model_freeze_at_adjusted">已调整该应用的冻结时机</string>
+    <string name="log_safe_mode_entered">系统服务异常重启，已进入安全模式，暂停结束进程（冻结照常）</string>
+    <string name="log_safe_mode_cleared">安全模式已解除，已恢复正常处置</string>
+    <string name="log_cardless_killed">后台运行且没有最近任务卡片，已结束</string>
+    <string name="log_kill_policy_killed">后台运行时按进程设置结束了子进程</string>
+</resources>

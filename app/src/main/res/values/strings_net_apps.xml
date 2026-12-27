@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="net_apps_title">网速覆盖应用</string>
+    <string name="net_apps_note">%1$s · 开机以来的累计流量</string>
+    <string name="net_apps_empty">没有流量记录</string>
+    <string name="net_apps_unknown_uid">UID %1$d</string>
+    <string name="net_apps_more">%1$s 等 %2$d 个应用</string>
+    <string name="net_apps_total">↓ %1$s · ↑ %2$s</string>
+</resources>

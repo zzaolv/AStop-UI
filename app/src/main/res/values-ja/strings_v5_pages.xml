@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="pg5_events_title">アプリのイベント</string>
+    <string name="pg5_usage_title">アプリの使用状況</string>
+    <string name="pg5_open_runtime">実行の詳細</string>
+    <string name="pg5_usage_launches">起動</string>
+    <string name="pg5_usage_notifications">通知</string>
+    <string name="pg5_usage_wakeups">ウェイク</string>
+    <string name="pg5_usage_frozen">フリーズ時間</string>
+    <string name="pg5_usage_sessions">使用履歴</string>
+    <string name="pg5_sessions_capped">履歴が多いため、最近の分のみ表示しています</string>
+    <string name="pg5_session_range">%1$s – %2$s</string>
+</resources>

@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- 引导页失败原因与详情区文案。 -->
+<resources>
+    <string name="setup_err_root_unavailable">无法获取 root 权限，请在 root 管理器中授权后重试。</string>
+    <string name="setup_err_root_manager_ambiguous">检测到多个 root 管理器，请点击“选择 root 管理器”指定一个。</string>
+    <string name="setup_err_root_manager_unknown">未能识别 root 管理器，请点击“选择 root 管理器”手动指定。</string>
+    <string name="setup_err_magisk_too_old">Magisk 版本过低，请升级后再安装模块。</string>
+    <string name="setup_err_module_install_failed">模块安装失败。</string>
+    <string name="setup_err_daemon_asset_missing">安装包缺少守护进程文件，请重新安装 AStop。</string>
+    <string name="setup_err_daemon_signature_invalid">守护进程文件校验未通过，请重新安装 AStop。</string>
+    <string name="setup_err_daemon_deploy_failed">守护进程部署失败。</string>
+    <string name="setup_err_daemon_not_ready">守护进程已启动，但迟迟没有就绪。</string>
+    <string name="setup_err_daemon_handshake_failed">与守护进程握手失败。</string>
+    <string name="setup_err_daemon_version_mismatch">守护进程版本与应用不一致，请重新部署。</string>
+    <string name="setup_err_controller_other">已有其他控制方在运行，可选择接管。</string>
+    <string name="setup_err_controller_register_failed">注册控制方失败。</string>
+    <string name="setup_err_take_over_failed">接管控制方失败。</string>
+    <string name="setup_err_lsposed_missing">未检测到 LSPosed，请先安装并启用后重新检查。</string>
+    <string name="setup_err_scope_denied">LSPosed 拒绝了作用域申请，请在 LSPosed 中手动勾选。</string>
+    <string name="setup_err_scope_failed">申请作用域失败。</string>
+    <string name="setup_err_unknown">操作未能完成（原因：%1$s）。</string>
+    <string name="setup_err_detail_show">查看详情</string>
+    <string name="setup_err_detail_hide">收起详情</string>
+    <string name="setup_err_detail_copy">复制</string>
+</resources>

@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="runtime_processes">进程</string>
+    <string name="runtime_process_count">%1$d 个进程</string>
+    <string name="runtime_configure">配置</string>
+    <string name="runtime_frozen_for">已冻结时长</string>
+    <string name="runtime_freeze_in">距离冻结</string>
+    <string name="runtime_hold">暂不冻结原因</string>
+    <string name="runtime_partial_thaw">推送进程正被临时解冻</string>
+    <string name="runtime_counter_freeze">冻结次数</string>
+    <string name="runtime_counter_wake">唤醒次数</string>
+    <string name="runtime_counter_force_stop">强制停止次数</string>
+    <string name="runtime_counters_since_boot">本次开机以来</string>
+</resources>

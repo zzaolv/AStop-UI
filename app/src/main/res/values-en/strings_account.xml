@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="account_center_title">Account</string>
+    <string name="account_center_account">Account</string>
+    <string name="account_login_register">Sign in / Sign up</string>
+    <string name="account_login_register_hint">Sign in to use cloud backup</string>
+    <string name="account_center_backup_row">Backup &amp; restore</string>
+    <string name="license_days_left">%1$d days left</string>
+    <string name="license_grace_badge">Grace period</string>
+    <string name="license_busy_title">Activating…</string>
+    <string name="license_buy">Buy</string>
+</resources>

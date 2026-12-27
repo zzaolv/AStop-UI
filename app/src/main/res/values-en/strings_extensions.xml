@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- 扩展 tab 与扩展中心的文案。 -->
+<resources>
+    <string name="ext_none_running">No running extensions</string>
+    <string name="ext_none_running_body">Install and enable one in the Extension center and it will show up here.</string>
+    <string name="ext_go_center">Go to Extension center</string>
+    <string name="ext_installed_empty">No extensions installed.</string>
+    <string name="ext_available">Available</string>
+    <string name="ext_update">Update</string>
+    <string name="ext_update_to">Update available: version %1$s</string>
+</resources>

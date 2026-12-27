@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="about_thanks">スペシャルサンクス：Backdrop、Reicon</string>
+    <string name="about_docs">使い方ガイド</string>
+    <string name="about_feedback">フィードバック</string>
+    <string name="about_current_version">現在のバージョン</string>
+    <string name="about_developer">開発者</string>
+    <string name="about_other">その他</string>
+    <string name="about_changelog">更新履歴</string>
+    <string name="about_changelog_subtitle">バージョン履歴と変更内容を表示</string>
+    <string name="about_open_failed">リンクを開けませんでした</string>
+</resources>

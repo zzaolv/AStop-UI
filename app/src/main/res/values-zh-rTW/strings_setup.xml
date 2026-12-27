@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- 引导页失败原因与详情区文案。 -->
+<resources>
+    <string name="setup_err_root_unavailable">無法取得 root 權限，請在 root 管理器中授權後重試。</string>
+    <string name="setup_err_root_manager_ambiguous">偵測到多個 root 管理器，請點選「選擇 root 管理器」指定一個。</string>
+    <string name="setup_err_root_manager_unknown">無法辨識 root 管理器，請點選「選擇 root 管理器」手動指定。</string>
+    <string name="setup_err_magisk_too_old">Magisk 版本過低，請升級後再安裝模組。</string>
+    <string name="setup_err_module_install_failed">模組安裝失敗。</string>
+    <string name="setup_err_daemon_asset_missing">安裝包缺少常駐程式檔案，請重新安裝 AStop。</string>
+    <string name="setup_err_daemon_signature_invalid">常駐程式檔案驗證未通過，請重新安裝 AStop。</string>
+    <string name="setup_err_daemon_deploy_failed">常駐程式部署失敗。</string>
+    <string name="setup_err_daemon_not_ready">常駐程式已啟動，但遲遲沒有就緒。</string>
+    <string name="setup_err_daemon_handshake_failed">與常駐程式握手失敗。</string>
+    <string name="setup_err_daemon_version_mismatch">常駐程式版本與應用程式不一致，請重新部署。</string>
+    <string name="setup_err_controller_other">已有其他控制方在執行，可選擇接管。</string>
+    <string name="setup_err_controller_register_failed">註冊控制方失敗。</string>
+    <string name="setup_err_take_over_failed">接管控制方失敗。</string>
+    <string name="setup_err_lsposed_missing">未偵測到 LSPosed，請先安裝並啟用後重新檢查。</string>
+    <string name="setup_err_scope_denied">LSPosed 拒絕了作用域申請，請在 LSPosed 中手動勾選。</string>
+    <string name="setup_err_scope_failed">申請作用域失敗。</string>
+    <string name="setup_err_unknown">操作未能完成（原因：%1$s）。</string>
+    <string name="setup_err_detail_show">查看詳情</string>
+    <string name="setup_err_detail_hide">收起詳情</string>
+    <string name="setup_err_detail_copy">複製</string>
+</resources>

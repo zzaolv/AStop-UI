@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="home_running_group_active">실행 중</string>
+    <string name="home_running_procs">프로세스 %1$d개</string>
+    <string name="home_running_more">+%1$d</string>
+    <string name="home_kernel_unknown">알 수 없음</string>
+    <string name="home_kernel_astop">AStop</string>
+    <string name="home_kernel_rekernel">ReKernel</string>
+    <string name="home_kernel_hans">Hans</string>
+    <string name="home_kernel_millet">Millet</string>
+    <string name="home_kernel_vivo">vivo</string>
+    <string name="home_channel_binder">Binder</string>
+    <string name="home_channel_uds">UDS</string>
+    <string name="home_channel_tcp">TCP</string>
+    <string name="home_conn_connected">연결됨</string>
+    <string name="home_conn_disconnected">연결 안 됨</string>
+    <string name="home_kernel_subtitle">%1$s · %2$s</string>
+    <string name="home_kernel_mode_ebpf">내장 eBPF</string>
+    <string name="home_kernel_mode_netlink">Netlink</string>
+    <string name="home_kernel_mode_hook">시스템 훅</string>
+    <string name="home_daemon_channel">데몬 통신</string>
+    <string name="home_system_title">시스템 정보</string>
+    <string name="home_android_version">Android 버전</string>
+    <string name="home_android_value">%1$s (API %2$d)</string>
+    <string name="home_kernel_version">커널 버전</string>
+    <string name="home_kernel_copied">복사됨</string>
+    <string name="home_metric_mem_main">RAM %.0f%%</string>
+    <string name="home_metric_mem_swap">Swap %.0f%%</string>
+    <string name="running_non_cached">캐시되지 않음</string>
+</resources>

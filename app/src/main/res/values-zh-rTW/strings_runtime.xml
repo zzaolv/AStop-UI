@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="runtime_processes">程序</string>
+    <string name="runtime_process_count">%1$d 個程序</string>
+    <string name="runtime_configure">設定</string>
+    <string name="runtime_frozen_for">已凍結時間</string>
+    <string name="runtime_freeze_in">距離凍結</string>
+    <string name="runtime_hold">暫不凍結原因</string>
+    <string name="runtime_partial_thaw">推播程序正被暫時解凍</string>
+    <string name="runtime_counter_freeze">凍結次數</string>
+    <string name="runtime_counter_wake">喚醒次數</string>
+    <string name="runtime_counter_force_stop">強制停止次數</string>
+    <string name="runtime_counters_since_boot">本次開機以來</string>
+</resources>

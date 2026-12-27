@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="runtime_processes">Processes</string>
+    <string name="runtime_process_count">%1$d processes</string>
+    <string name="runtime_configure">Configure</string>
+    <string name="runtime_frozen_for">Frozen for</string>
+    <string name="runtime_freeze_in">Time until freeze</string>
+    <string name="runtime_hold">Held because</string>
+    <string name="runtime_partial_thaw">Push process is temporarily thawed</string>
+    <string name="runtime_counter_freeze">Freezes</string>
+    <string name="runtime_counter_wake">Wake-ups</string>
+    <string name="runtime_counter_force_stop">Force stops</string>
+    <string name="runtime_counters_since_boot">Since this boot</string>
+</resources>

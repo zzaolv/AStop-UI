@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="setup_connecting_title">正在連線常駐程式</string>
+    <string name="setup_connecting_body">正在重新連線常駐程式，通常幾秒內即可完成。</string>
+    <string name="status_banner_connecting">正在連線常駐程式…</string>
+    <string name="status_banner_daemon_stopped">常駐程式未執行</string>
+    <string name="status_banner_no_root">未取得 root 權限</string>
+    <string name="status_banner_root_denied">root 授權被拒絕</string>
+    <string name="status_banner_unsupported">裝置不受支援</string>
+    <string name="status_banner_module_missing">開機模組未安裝</string>
+    <string name="status_banner_module_outdated">開機模組需要更新</string>
+    <string name="status_banner_pending_reboot">重新啟動後生效</string>
+    <string name="status_banner_daemon_updating">常駐程式更新中</string>
+    <string name="status_banner_lsposed_missing">未偵測到 LSPosed</string>
+    <string name="status_banner_scope_missing">LSPosed 作用域未勾選</string>
+    <string name="status_banner_controller_other">已由其他應用程式控制</string>
+    <string name="status_banner_tap_cd">點按修復</string>
+    <string name="tab_core">核心</string>
+    <string name="core_apps_title">應用程式設定</string>
+    <string name="core_apps_summary">執行中 %1$d · 凍結 %2$d · 前景 %3$d</string>
+    <string name="core_apps_summary_empty">管理每個應用程式的凍結與背景策略</string>
+    <string name="core_events_view_all">查看全部</string>
+    <string name="ext_center_title">擴充功能中心</string>
+    <string name="diag_detail_title">診斷詳情</string>
+    <string name="account_avatar_cd">帳號中心</string>
+</resources>

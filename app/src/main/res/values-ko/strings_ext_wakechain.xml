@@ -1,0 +1,190 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- 홈 -->
+    <string name="ext_wakechain_home_title">앱 실행 체인</string>
+    <string name="ext_wakechain_run_running">정상 작동 중입니다. 불필요한 앱 간 실행을 차단하고 있습니다.</string>
+    <string name="ext_wakechain_run_disabled">꺼져 있습니다. 모든 실행을 허용합니다.</string>
+    <string name="ext_wakechain_run_safe_mode">코어가 안전 모드라 규칙이 일시 중지되었습니다. 모든 실행을 허용합니다.</string>
+    <string name="ext_wakechain_run_offline">차단 모듈이 연결되지 않아 지금은 적용되지 않습니다. 기기를 다시 시작하면 다시 연결됩니다.</string>
+    <string name="ext_wakechain_state_syncing">규칙을 동기화하는 중입니다. 곧 적용됩니다.</string>
+    <string name="ext_wakechain_hooks_partial">일부 검사 지점을 사용할 수 없어 해당 종류의 실행은 차단할 수 없습니다.</string>
+    <string name="ext_wakechain_bypass_notice">시스템이 실행하지 않은 차단: %1$s건</string>
+    <string name="ext_wakechain_open_events">기록 보기</string>
+    <string name="ext_wakechain_stats_blocked">차단됨</string>
+    <string name="ext_wakechain_stats_allowed">허용됨</string>
+    <string name="ext_wakechain_unavailable">지금은 데이터를 읽을 수 없습니다. 확장 기능이 실행 중인지 확인한 뒤 다시 시도하세요.</string>
+    <string name="ext_wakechain_system_caller">시스템</string>
+    <string name="ext_wakechain_any_app">모든 앱</string>
+
+    <!-- 앱별 모드 -->
+    <string name="ext_wakechain_modes_title">앱별 모드</string>
+    <string name="ext_wakechain_mode_allow">허용</string>
+    <string name="ext_wakechain_mode_restrict">제한</string>
+    <string name="ext_wakechain_mode_strict">엄격</string>
+    <string name="ext_wakechain_mode_allow_hint">이 앱이 실행되는 것을 차단하지 않습니다.</string>
+    <string name="ext_wakechain_mode_restrict_hint">다른 앱이 백그라운드 서비스를 시작하거나 브로드캐스트를 보내는 것을 차단합니다.</string>
+    <string name="ext_wakechain_mode_strict_hint">제한에 더해 화면 실행과 콘텐츠 접근도 차단합니다.</string>
+    <string name="ext_wakechain_mode_legend">%1$s: %2$s</string>
+    <string name="ext_wakechain_modes_view_set">설정됨</string>
+    <string name="ext_wakechain_modes_view_third_party">사용자 앱</string>
+    <string name="ext_wakechain_modes_view_all">모든 앱</string>
+    <string name="ext_wakechain_modes_empty_set">제한된 앱이 아직 없습니다. \"사용자 앱\"에서 앱을 골라 설정하세요.</string>
+    <string name="ext_wakechain_modes_empty">일치하는 앱이 없습니다.</string>
+    <string name="ext_wakechain_search_apps">앱 이름 또는 패키지 이름으로 검색</string>
+
+    <!-- 사용자 규칙 -->
+    <string name="ext_wakechain_rules_title">사용자 규칙</string>
+    <string name="ext_wakechain_rules_empty">사용자 규칙이 아직 없습니다. 오른쪽 위 버튼으로 추가하거나 차단 기록에서 만들 수 있습니다.</string>
+    <string name="ext_wakechain_rule_add">규칙 추가</string>
+    <string name="ext_wakechain_rule_edit">규칙 편집</string>
+    <string name="ext_wakechain_rule_title">%1$s → %2$s</string>
+    <string name="ext_wakechain_rule_sub">%1$s · %2$s</string>
+    <string name="ext_wakechain_rule_delete_title">이 규칙을 삭제할까요?</string>
+    <string name="ext_wakechain_rule_delete_text">삭제 후 10분 안에는 되돌릴 수 있습니다.</string>
+    <string name="ext_wakechain_rule_created">규칙을 만들었습니다.</string>
+    <string name="ext_wakechain_effect_deny">차단</string>
+    <string name="ext_wakechain_effect_allow">허용</string>
+    <string name="ext_wakechain_effect_deny_done">차단됨</string>
+    <string name="ext_wakechain_effect_allow_done">허용됨</string>
+    <string name="ext_wakechain_field_caller">실행 주체 패키지 이름</string>
+    <string name="ext_wakechain_field_caller_user">실행 주체 사용자 ID</string>
+    <string name="ext_wakechain_field_target">실행되는 앱 패키지 이름</string>
+    <string name="ext_wakechain_field_target_user">대상 앱 사용자 ID</string>
+    <string name="ext_wakechain_field_any_hint">비워 두면 모든 앱</string>
+    <string name="ext_wakechain_field_any_user_hint">비워 두면 모든 사용자 (기본 0, 복제 앱 예: 999)</string>
+    <string name="ext_wakechain_field_component">실행 방식</string>
+    <string name="ext_wakechain_field_priority">우선순위 (-1000~1000, 클수록 우선)</string>
+    <string name="ext_wakechain_field_note">메모</string>
+    <string name="ext_wakechain_search_package">패키지 이름 검색</string>
+    <string name="ext_wakechain_component_any">모든 방식</string>
+    <string name="ext_wakechain_component_activity">화면 열기</string>
+    <string name="ext_wakechain_component_service">서비스 시작</string>
+    <string name="ext_wakechain_component_broadcast">브로드캐스트 전송</string>
+    <string name="ext_wakechain_component_provider">콘텐츠 접근</string>
+    <string name="ext_wakechain_undo">되돌리기</string>
+    <string name="ext_wakechain_undo_hint">방금 규칙을 변경했습니다. 되돌릴 수 있습니다.</string>
+    <string name="ext_wakechain_undone">되돌렸습니다.</string>
+    <string name="ext_wakechain_undo_expired">되돌릴 수 있는 시간이 지났습니다.</string>
+
+    <!-- 차단 기록 -->
+    <string name="ext_wakechain_events_title">차단 기록</string>
+    <string name="ext_wakechain_events_empty">기록이 아직 없습니다.</string>
+    <string name="ext_wakechain_events_clear">기록 지우기</string>
+    <string name="ext_wakechain_events_clear_title">모든 기록을 지울까요?</string>
+    <string name="ext_wakechain_events_clear_text">차단 기록과 통계가 삭제되며 복구할 수 없습니다.</string>
+    <string name="ext_wakechain_events_cleared">기록을 지웠습니다.</string>
+    <string name="ext_wakechain_filter_all">전체</string>
+    <string name="ext_wakechain_filter_blocked">차단됨</string>
+    <string name="ext_wakechain_filter_bypassed">미적용</string>
+    <string name="ext_wakechain_badge_bypassed">미적용</string>
+    <string name="ext_wakechain_event_sub">%1$s · %2$s · %3$s</string>
+    <string name="ext_wakechain_from_event_title">이 기록으로 규칙 만들기</string>
+    <string name="ext_wakechain_scope_title">적용 범위</string>
+    <string name="ext_wakechain_scope_precise">이 종류의 실행만</string>
+    <string name="ext_wakechain_scope_caller_target">이 실행 주체에서 이 앱으로</string>
+    <string name="ext_wakechain_scope_target">모든 앱에서 이 앱으로</string>
+    <string name="ext_wakechain_scope_precise_hint">이 기록과 같은 실행에만 일치합니다.</string>
+    <string name="ext_wakechain_scope_caller_target_hint">이 실행 주체가 같은 방식으로 이 앱을 실행할 때 일치합니다.</string>
+    <string name="ext_wakechain_scope_target_hint">어떤 앱이든 같은 방식으로 이 앱을 실행할 때 일치합니다.</string>
+    <string name="ext_wakechain_create_rule">규칙 만들기</string>
+    <string name="ext_wakechain_view_diagnosis">판정 과정 보기</string>
+
+    <!-- 결과(이유 코드) -->
+    <string name="ext_wakechain_result_allowed">허용됨</string>
+    <string name="ext_wakechain_result_blocked">차단됨</string>
+    <string name="ext_wakechain_result_system_role">시스템 구성 요소가 실행해 허용됨</string>
+    <string name="ext_wakechain_result_recent">방금 사용한 앱이라 허용됨</string>
+    <string name="ext_wakechain_result_notification">알림을 눌러 실행해 허용됨</string>
+    <string name="ext_wakechain_result_push">푸시 메시지라 허용됨</string>
+    <string name="ext_wakechain_result_self">앱 자신의 호출이라 허용됨</string>
+    <string name="ext_wakechain_result_target_foreground">앱이 포그라운드에 있어 허용됨</string>
+    <string name="ext_wakechain_result_launcher">홈 화면에서 열어 허용됨</string>
+    <string name="ext_wakechain_result_rule_allow">내 규칙에 따라 허용됨</string>
+    <string name="ext_wakechain_result_safe_action">시스템 일반 알림이라 허용됨</string>
+    <string name="ext_wakechain_result_disabled">기능이 꺼져 있어 허용됨</string>
+    <string name="ext_wakechain_result_system_app">시스템 앱이라 허용됨</string>
+    <string name="ext_wakechain_result_not_ready">보호가 아직 준비되지 않아 허용됨</string>
+    <string name="ext_wakechain_result_critical">핵심 시스템 구성 요소라 허용됨</string>
+    <string name="ext_wakechain_result_target_running">앱이 이미 백그라운드에서 실행 중이라 허용됨</string>
+    <string name="ext_wakechain_result_foreground_caller">포그라운드 앱이 실행해 허용됨</string>
+    <string name="ext_wakechain_result_mode_allow">앱 모드가 허용이라 허용됨</string>
+    <string name="ext_wakechain_result_paused">규칙이 일시 중지되어 허용됨</string>
+    <string name="ext_wakechain_result_default_allow">일치하는 규칙이 없어 허용됨</string>
+    <string name="ext_wakechain_result_mode_deny">앱 모드에 따라 차단됨</string>
+    <string name="ext_wakechain_result_rule_deny">내 규칙에 따라 차단됨</string>
+    <string name="ext_wakechain_result_default_deny">기본 설정에 따라 차단됨</string>
+
+    <!-- 진단 -->
+    <string name="ext_wakechain_diagnose_title">판정 과정</string>
+    <string name="ext_wakechain_diagnose_blocked">차단됨: %1$s</string>
+    <string name="ext_wakechain_diagnose_allowed">허용됨: %1$s</string>
+    <string name="ext_wakechain_diagnose_differs">지금의 규칙으로 다시 판정하면 당시와 결과가 다릅니다.</string>
+    <string name="ext_wakechain_diagnose_gone">이 기록은 더 이상 없습니다.</string>
+    <string name="ext_wakechain_diagnose_steps">검사 과정</string>
+    <string name="ext_wakechain_diagnose_rule">일치한 규칙</string>
+    <string name="ext_wakechain_diagnose_target_state">당시 앱의 상태</string>
+    <string name="ext_wakechain_state_not_running">실행 안 됨</string>
+    <string name="ext_wakechain_state_background">백그라운드 실행 중</string>
+    <string name="ext_wakechain_state_foreground">포그라운드</string>
+    <string name="ext_wakechain_state_frozen">동결됨</string>
+    <string name="ext_wakechain_step_system_uid">시스템 앱인가</string>
+    <string name="ext_wakechain_step_ready">보호가 준비되었는가</string>
+    <string name="ext_wakechain_step_enabled">기능이 켜져 있는가</string>
+    <string name="ext_wakechain_step_suspended">규칙이 일시 중지되지 않았는가</string>
+    <string name="ext_wakechain_step_self">앱 자신의 호출인가</string>
+    <string name="ext_wakechain_step_critical">핵심 시스템 구성 요소인가</string>
+    <string name="ext_wakechain_step_target_foreground">앱이 포그라운드에 있는가</string>
+    <string name="ext_wakechain_step_foreground_caller">실행 주체가 포그라운드에 있는가</string>
+    <string name="ext_wakechain_step_launcher">홈 화면에서 열었는가</string>
+    <string name="ext_wakechain_step_push">푸시 메시지인가</string>
+    <string name="ext_wakechain_step_safe_action">시스템 일반 알림인가</string>
+    <string name="ext_wakechain_step_recent">방금 사용한 앱인가</string>
+    <string name="ext_wakechain_step_rule">규칙에 따른 판정</string>
+    <string name="ext_wakechain_step_default">규칙이 없을 때의 기본 처리</string>
+    <string name="ext_wakechain_step_passed">해당 없음, 계속 검사</string>
+    <string name="ext_wakechain_step_matched">해당함</string>
+    <string name="ext_wakechain_step_decided_block">여기서 차단으로 판정</string>
+    <string name="ext_wakechain_step_decided_allow">여기서 허용으로 판정</string>
+    <string name="ext_wakechain_step_sub">%1$s · %2$s</string>
+
+    <!-- 설정 -->
+    <string name="ext_wakechain_settings_title">설정</string>
+    <string name="ext_wakechain_set_enabled">사용</string>
+    <string name="ext_wakechain_set_enabled_hint">끄면 모든 실행을 허용합니다.</string>
+    <string name="ext_wakechain_set_default">규칙이 없을 때</string>
+    <string name="ext_wakechain_set_default_hint">백그라운드 서비스와 브로드캐스트에만 적용되며 화면과 콘텐츠 접근에는 영향이 없습니다.</string>
+    <string name="ext_wakechain_set_log_mode">기록 범위</string>
+    <string name="ext_wakechain_log_mode_deny_only">차단만 기록</string>
+    <string name="ext_wakechain_log_mode_wake">차단과 실행 기록</string>
+    <string name="ext_wakechain_log_mode_all">모두 기록</string>
+    <string name="ext_wakechain_set_grace">부팅 후 허용 시간(초, 0~%1$d)</string>
+    <string name="ext_wakechain_set_grace_hint">기기나 모듈이 시작된 뒤 이 시간 동안은 차단하지 않아 부팅에 영향을 주지 않습니다.</string>
+    <string name="ext_wakechain_set_recent">최근 사용 보호(초, 0~%1$d)</string>
+    <string name="ext_wakechain_set_recent_hint">방금 사용한 앱은 이 시간 동안 차단되지 않습니다. 0이면 꺼집니다.</string>
+    <string name="ext_wakechain_set_retention">기록 보관 일수(%1$d~%2$d)</string>
+    <string name="ext_wakechain_settings_out_of_range">값이 범위를 벗어나 저장되지 않았습니다.</string>
+
+    <!-- 앱 상세 섹션 -->
+    <string name="ext_wakechain_section_mode">실행 체인 모드</string>
+    <string name="ext_wakechain_section_no_recent">최근 차단한 내역이 없습니다.</string>
+    <string name="ext_wakechain_section_recent_title">%1$s의 실행을 차단함</string>
+    <string name="ext_wakechain_section_open_events">차단 기록 보기</string>
+    <string name="ext_wakechain_section_open_home">앱 실행 체인 열기</string>
+    <string name="ext_wakechain_section_unavailable">지금은 데이터를 읽을 수 없습니다.</string>
+
+    <!-- 사용자 로그 -->
+    <string name="ext_wakechain_log_mode_allow">앱의 실행 모드를 허용으로 설정했습니다</string>
+    <string name="ext_wakechain_log_mode_restrict">앱의 실행 모드를 제한으로 설정했습니다</string>
+    <string name="ext_wakechain_log_mode_strict">앱의 실행 모드를 엄격으로 설정했습니다</string>
+    <string name="ext_wakechain_log_source_user">사용자</string>
+    <string name="ext_wakechain_log_source_model">어시스턴트</string>
+    <string name="ext_wakechain_log_rule_saved_deny">차단 규칙을 저장했습니다 (%1$s)</string>
+    <string name="ext_wakechain_log_rule_saved_allow">허용 규칙을 저장했습니다 (%1$s)</string>
+    <string name="ext_wakechain_log_rule_deleted_deny">차단 규칙을 삭제했습니다 (%1$s)</string>
+    <string name="ext_wakechain_log_rule_deleted_allow">허용 규칙을 삭제했습니다 (%1$s)</string>
+    <string name="ext_wakechain_log_rule_undone">마지막 규칙 변경을 되돌렸습니다</string>
+    <string name="ext_wakechain_log_paused">코어가 안전 모드라 실행 규칙을 일시 중지했습니다</string>
+    <string name="ext_wakechain_log_resumed">실행 규칙을 다시 적용합니다</string>
+    <string name="ext_wakechain_log_sync_stalled">규칙 동기화가 아직 끝나지 않아 다시 시도합니다</string>
+    <string name="ext_wakechain_log_bypass">시스템이 실행하지 않은 차단이 %1$s건 있습니다</string>
+</resources>

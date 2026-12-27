@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- 核心（守护进程）写入的用户日志文案，键见 ui/common/LogText.kt。 -->
+<resources>
+    <string name="log_circuit_breaker_suspended">Freezing this app too often; freezing is paused for now</string>
+    <string name="log_circuit_breaker_resumed">Freezing resumed for this app</string>
+    <string name="log_model_freeze_at_adjusted">Freeze timing adjusted for this app</string>
+    <string name="log_safe_mode_entered">System service restarted unexpectedly; safe mode on, process termination paused (freezing continues)</string>
+    <string name="log_safe_mode_cleared">Safe mode ended; normal actions resumed</string>
+    <string name="log_cardless_killed">Running in background without a recent-tasks card; stopped</string>
+    <string name="log_kill_policy_killed">Child process stopped in background per process setting</string>
+</resources>

@@ -1,0 +1,120 @@
+# 语义图标名 -> Reicon 图标名。
+# 页面只用左侧语义名（AStopIcons.<语义名>），换图标只改右侧。
+# 右侧取自 reicon 包 index.d.ts 的导出名，生成时逐个校验。
+# 语义名需为 lowerCamelCase，且不能是 Kotlin 关键字。
+
+[icons]
+# --- 底部导航与一级入口 ---
+overview = "Home"            # 概览 Tab
+apps = "Grid2"               # 应用 Tab
+extensions = "Puzzle"        # 扩展 Tab
+settings = "Settings"        # 设置 Tab
+store = "Store"              # 扩展中心
+
+# --- 冻结状态与保护 ---
+frozen = "Snowflake"         # 已冻结（冰蓝）
+thaw = "Sun"                 # 解冻 / 恢复运行
+shield = "Shield"            # 保护
+shieldCheck = "ShieldCheck"  # 保护正常
+power = "Power"              # 开关 / 电源
+rocket = "Rocket"            # 加速 / 启动
+moon = "Moon"                # Doze（深度休眠）
+alarm = "Alarm"              # 唤醒闹钟
+timer = "Timer"              # 宽限 / 倒计时
+history = "History"          # 最近事件 / 历史
+clock = "ClockCircle"        # 时间
+
+# --- 通用操作 ---
+search = "Search"            # 搜索
+filter = "Filter"            # 筛选
+sort = "Sort"                # 排序
+back = "ArrowLeft"           # 返回
+close = "Xmark"              # 关闭
+more = "MoreH"               # 更多
+check = "Check"              # 勾选
+checkCircle = "CheckCircle"  # 成功状态
+add = "Plus"                 # 添加
+remove = "Minus"             # 移除
+edit = "Edit"                # 编辑
+delete = "Trash"             # 删除（危险操作）
+refresh = "Refresh"          # 刷新
+copy = "Copy"                # 复制
+share = "Share"              # 分享
+link = "Link"                # 链接
+externalLink = "ArrowUpRight" # 跳转到外部
+list = "List"                # 列表视图
+sliders = "Sliders"          # 调节 / 偏好
+ban = "Forbidden"            # 禁止 / 豁免规则
+
+# --- 箭头 ---
+chevronLeft = "ChevronLeft"
+chevronRight = "ChevronRight"   # 列表行尾部指示
+chevronDown = "ChevronDown"     # 展开
+chevronUp = "ChevronUp"         # 收起
+
+# --- 状态提示 ---
+warning = "Warning"          # 警告
+error = "XCircle"            # 错误
+info = "InfoCircle"          # 提示
+help = "HelpCircle"          # 帮助
+bell = "Bell"                # 通知
+
+# --- 实时指标与系统资源 ---
+cpu = "Cpu"                  # CPU
+memory = "Ram"               # 内存
+network = "Globe"            # 网络
+wifi = "Wifi"                # Wi-Fi
+cellular = "Signal"          # 蜂窝网络
+battery = "Battery"          # 电量
+charging = "BatteryCharging" # 充电
+bolt = "Bolt"                # 耗电 / 能耗
+gauge = "Gauge"              # 仪表 / 性能
+chart = "ChartBar"           # 统计图表
+trendUp = "TrendUp"          # 趋势上升
+process = "Activity"         # 进程 / 活动
+server = "Server"            # 守护进程 / 服务
+database = "Database"        # 数据库
+terminal = "TerminalSquare"  # 终端 / 探针诊断
+bug = "Bug"                  # 诊断 / 问题反馈
+
+# --- 授权、账号与云 ---
+key = "Key"                  # 授权
+lock = "Lock"                # 已锁定
+unlock = "Unlock"            # 未锁定
+user = "User"                # 账号
+login = "Login"              # 登录
+logout = "Logout"            # 退出登录
+cloud = "Cloud"              # 云
+cloudUpload = "CloudUpload"  # 云备份上传
+cloudDownload = "CloudDownload" # 云备份下载
+update = "CircleArrowUp"     # 有可用更新
+download = "Download"        # 下载
+exportData = "Export"        # 导出
+importData = "Import"        # 导入
+restore = "Undo"             # 恢复 / 撤销
+
+# --- 外观与语言 ---
+language = "Language"        # 语言
+palette = "Palette"          # 取色 / 主题色
+wallpaper = "Wallpaper"      # 壁纸背景
+image = "Image"              # 图片
+video = "Video"              # 视频背景
+themeMode = "DarkLight"      # 深浅色模式
+
+# --- 内容与其他 ---
+log = "DocumentText"         # 日志
+file = "File"                # 文件
+folder = "Folder"            # 文件夹
+tag = "Tag"                  # 标签
+mail = "Envelope"            # 反馈邮件
+qrCode = "Qr"                # 二维码（购买页）
+location = "Location"       # 位置
+music = "Music"              # 音乐（媒体类应用）
+star = "Star"                # 收藏
+heart = "Heart"              # 喜欢 / 捐赠
+pin = "Pin"                  # 置顶
+eye = "Eye"                  # 显示
+eyeOff = "EyeOff"            # 隐藏
+play = "Play"                # 播放
+pause = "Pause"              # 暂停
+stop = "Stop"                # 停止

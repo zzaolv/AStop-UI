@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="apps_ui_loading">読み込み中</string>
+    <string name="apps_ui_search">検索</string>
+    <string name="apps_ui_more">その他</string>
+    <string name="apps_ui_critical_notice">重要なアプリは常に除外されます。変更するには右上の設定で「重要なアプリ」をオフにしてください。</string>
+</resources>

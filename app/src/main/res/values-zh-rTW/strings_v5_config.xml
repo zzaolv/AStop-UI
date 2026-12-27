@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="cfg5_critical_locked">此應用程式由系統認定為關鍵應用程式，無法修改。</string>
+    <string name="cfg5_critical_switch">關鍵應用程式</string>
+    <string name="cfg5_critical_locked_hint">系統核心應用程式，無法修改</string>
+    <string name="cfg5_critical_overridden">已手動設定</string>
+    <string name="cfg5_synthetic_hint">尚未執行過，顯示預設設定；修改後立即生效。</string>
+    <string name="cfg5_critical_notice">關鍵應用程式一律豁免；關閉上方開關後即可設定。</string>
+    <string name="cfg5_reset_text">該應用程式的模式、選項、子程序策略與關鍵應用程式的手動設定都會還原為預設值。</string>
+</resources>

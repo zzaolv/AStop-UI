@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- 引导页失败原因与详情区文案。 -->
+<resources>
+    <string name="setup_err_root_unavailable">root 권한을 얻지 못했습니다. root 관리자에서 허용한 뒤 다시 시도해 주세요.</string>
+    <string name="setup_err_root_manager_ambiguous">root 관리자가 여러 개 감지되었습니다. \"root 관리자 선택\"을 눌러 하나를 지정해 주세요.</string>
+    <string name="setup_err_root_manager_unknown">root 관리자를 식별하지 못했습니다. \"root 관리자 선택\"을 눌러 직접 지정해 주세요.</string>
+    <string name="setup_err_magisk_too_old">Magisk 버전이 너무 낮습니다. 업데이트한 뒤 모듈을 설치해 주세요.</string>
+    <string name="setup_err_module_install_failed">모듈 설치에 실패했습니다.</string>
+    <string name="setup_err_daemon_asset_missing">앱 패키지에 데몬 파일이 없습니다. AStop을 다시 설치해 주세요.</string>
+    <string name="setup_err_daemon_signature_invalid">데몬 파일 검증에 실패했습니다. AStop을 다시 설치해 주세요.</string>
+    <string name="setup_err_daemon_deploy_failed">데몬 배치에 실패했습니다.</string>
+    <string name="setup_err_daemon_not_ready">데몬이 시작되었지만 준비가 끝나지 않았습니다.</string>
+    <string name="setup_err_daemon_handshake_failed">데몬과의 핸드셰이크에 실패했습니다.</string>
+    <string name="setup_err_daemon_version_mismatch">데몬 버전이 앱과 일치하지 않습니다. 다시 배치해 주세요.</string>
+    <string name="setup_err_controller_other">다른 컨트롤러가 이미 실행 중입니다. 인계받을 수 있습니다.</string>
+    <string name="setup_err_controller_register_failed">컨트롤러 등록에 실패했습니다.</string>
+    <string name="setup_err_take_over_failed">컨트롤러 인계에 실패했습니다.</string>
+    <string name="setup_err_lsposed_missing">LSPosed를 찾을 수 없습니다. 설치하고 활성화한 뒤 다시 확인해 주세요.</string>
+    <string name="setup_err_scope_denied">LSPosed가 범위 요청을 거부했습니다. LSPosed에서 직접 선택해 주세요.</string>
+    <string name="setup_err_scope_failed">범위 요청에 실패했습니다.</string>
+    <string name="setup_err_unknown">작업을 완료하지 못했습니다(원인: %1$s).</string>
+    <string name="setup_err_detail_show">상세 정보 보기</string>
+    <string name="setup_err_detail_hide">상세 정보 접기</string>
+    <string name="setup_err_detail_copy">복사</string>
+</resources>

@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="cfg5_critical_locked">このアプリはシステムにより重要なアプリとされているため、変更できません。</string>
+    <string name="cfg5_critical_switch">重要なアプリ</string>
+    <string name="cfg5_critical_locked_hint">システムのコアアプリのため変更できません</string>
+    <string name="cfg5_critical_overridden">手動で設定済み</string>
+    <string name="cfg5_synthetic_hint">まだ実行されていません。初期設定を表示しています。変更はすぐに反映されます。</string>
+    <string name="cfg5_critical_notice">重要なアプリは常に除外されます。上のスイッチをオフにすると設定できます。</string>
+    <string name="cfg5_reset_text">このアプリのモード、オプション、サブプロセスのポリシー、重要なアプリの手動設定がすべて初期値に戻ります。</string>
+</resources>

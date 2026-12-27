@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="process_card_adj_label">회수 우선순위 · %1$s %2$d</string>
+    <string name="process_card_adj_original">원래 값 %1$d · %2$s</string>
+    <string name="process_card_adj_modified">변경 후 %1$d · %2$s</string>
+    <string name="process_card_adj_description">회수 우선순위: %1$s</string>
+    <string name="process_card_adj_band_system">시스템 상주</string>
+    <string name="process_card_adj_band_foreground">포그라운드</string>
+    <string name="process_card_adj_band_visible">표시 중</string>
+    <string name="process_card_adj_band_service">백그라운드 서비스</string>
+    <string name="process_card_adj_band_cached">캐시</string>
+    <string name="process_card_fgs_data_sync">데이터 동기화</string>
+    <string name="process_card_fgs_media_playback">미디어 재생</string>
+    <string name="process_card_fgs_phone_call">통화</string>
+    <string name="process_card_fgs_location">위치</string>
+    <string name="process_card_fgs_connected_device">연결된 기기</string>
+    <string name="process_card_fgs_media_projection">미디어 프로젝션</string>
+    <string name="process_card_fgs_camera">카메라</string>
+    <string name="process_card_fgs_microphone">마이크</string>
+    <string name="process_card_fgs_health">건강</string>
+    <string name="process_card_fgs_remote_messaging">원격 메시지</string>
+    <string name="process_card_fgs_system_exempted">시스템 예외</string>
+    <string name="process_card_fgs_short_service">단기 서비스</string>
+    <string name="process_card_fgs_file_management">파일 관리</string>
+    <string name="process_card_fgs_media_processing">미디어 처리</string>
+    <string name="process_card_fgs_special_use">특수 용도</string>
+    <string name="process_card_service_uptime">실행 시간 %1$s</string>
+</resources>

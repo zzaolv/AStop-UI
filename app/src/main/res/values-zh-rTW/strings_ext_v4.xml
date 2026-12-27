@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- 进程管理表格与悬浮栏、应用唤醒链路首页 / 单应用页 / 今日记录。 -->
+<resources>
+    <string name="ext_process_col_name">名稱</string>
+    <string name="ext_process_col_pid">PID</string>
+    <string name="ext_process_col_res">RES</string>
+    <string name="ext_process_col_cpu">CPU%</string>
+    <string name="ext_process_filter">篩選</string>
+    <string name="ext_process_filter_apps">Android 應用</string>
+    <string name="ext_process_filter_native">其他行程</string>
+    <string name="ext_process_filter_all">全部行程</string>
+    <string name="ext_process_group_procs">%1$d 個行程</string>
+    <string name="ext_process_expand">展開</string>
+    <string name="ext_process_collapse">收合</string>
+    <string name="ext_process_open_app">查看應用行程</string>
+    <string name="ext_wakechain_master_title">攔截應用喚醒</string>
+    <string name="ext_wakechain_stat_rules">自訂規則</string>
+    <string name="ext_wakechain_stat_today_blocked">今日攔截</string>
+    <string name="ext_wakechain_history">歷史</string>
+    <string name="ext_wakechain_filter_custom">有自訂規則</string>
+    <string name="ext_wakechain_apps_empty">沒有符合條件的應用</string>
+    <string name="ext_wakechain_rule_count_badge">%1$d 條規則</string>
+    <string name="ext_wakechain_menu_more">更多</string>
+    <string name="ext_wakechain_app_rules_title">自訂規則</string>
+    <string name="ext_wakechain_app_rules_empty">這個應用還沒有自訂規則</string>
+    <string name="ext_wakechain_today_records">今日記錄</string>
+    <string name="ext_wakechain_today_title">今日應用喚醒鏈路記錄</string>
+    <string name="ext_wakechain_today_total">今天總觸發</string>
+    <string name="ext_wakechain_today_empty">今天還沒有記錄</string>
+    <string name="ext_wakechain_today_app_empty">這個應用今天沒有記錄</string>
+    <string name="ext_wakechain_pill_triggers">%1$d 次觸發</string>
+    <string name="ext_wakechain_pill_allowed">%1$d 放行</string>
+    <string name="ext_wakechain_pill_blocked">%1$d 攔截</string>
+    <string name="ext_wakechain_record_title">%1$s %2$s</string>
+</resources>

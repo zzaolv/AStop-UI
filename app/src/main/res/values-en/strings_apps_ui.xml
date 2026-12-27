@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="apps_ui_loading">Loading</string>
+    <string name="apps_ui_search">Search</string>
+    <string name="apps_ui_more">More</string>
+    <string name="apps_ui_critical_notice">Critical apps are always exempt. Turn off \'Critical app\' in Configure (top right) to change this.</string>
+</resources>

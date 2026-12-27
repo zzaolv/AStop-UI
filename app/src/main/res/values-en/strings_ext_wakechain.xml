@@ -1,0 +1,190 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Home -->
+    <string name="ext_wakechain_home_title">Wake Chain</string>
+    <string name="ext_wakechain_run_running">Working. Unwanted app-to-app wake-ups are being blocked.</string>
+    <string name="ext_wakechain_run_disabled">Turned off. All wake-ups are allowed.</string>
+    <string name="ext_wakechain_run_safe_mode">The core is in safe mode. Rules are paused and all wake-ups are allowed.</string>
+    <string name="ext_wakechain_run_offline">The blocking module is not connected, so nothing is blocked for now. It reconnects after a reboot.</string>
+    <string name="ext_wakechain_state_syncing">Rules are syncing and will take effect shortly.</string>
+    <string name="ext_wakechain_hooks_partial">Some checkpoints are unavailable, so those kinds of wake-ups cannot be blocked.</string>
+    <string name="ext_wakechain_bypass_notice">Blocks not enforced by the system: %1$s.</string>
+    <string name="ext_wakechain_open_events">View records</string>
+    <string name="ext_wakechain_stats_blocked">Blocked</string>
+    <string name="ext_wakechain_stats_allowed">Allowed</string>
+    <string name="ext_wakechain_unavailable">Can\'t read data right now. Make sure the extension is running, then try again.</string>
+    <string name="ext_wakechain_system_caller">System</string>
+    <string name="ext_wakechain_any_app">Any app</string>
+
+    <!-- Per-app mode -->
+    <string name="ext_wakechain_modes_title">Per-app mode</string>
+    <string name="ext_wakechain_mode_allow">Allow</string>
+    <string name="ext_wakechain_mode_restrict">Restrict</string>
+    <string name="ext_wakechain_mode_strict">Strict</string>
+    <string name="ext_wakechain_mode_allow_hint">Does not block this app from being woken.</string>
+    <string name="ext_wakechain_mode_restrict_hint">Blocks other apps from starting its background services and sending it broadcasts.</string>
+    <string name="ext_wakechain_mode_strict_hint">On top of Restrict, also blocks opening its screens and accessing its content.</string>
+    <string name="ext_wakechain_mode_legend">%1$s: %2$s</string>
+    <string name="ext_wakechain_modes_view_set">Configured</string>
+    <string name="ext_wakechain_modes_view_third_party">User apps</string>
+    <string name="ext_wakechain_modes_view_all">All apps</string>
+    <string name="ext_wakechain_modes_empty_set">No app is restricted yet. Pick apps under \"User apps\" to set them up.</string>
+    <string name="ext_wakechain_modes_empty">No matching apps.</string>
+    <string name="ext_wakechain_search_apps">Search by app name or package</string>
+
+    <!-- Custom rules -->
+    <string name="ext_wakechain_rules_title">Custom rules</string>
+    <string name="ext_wakechain_rules_empty">No custom rules yet. Tap the button at the top right to add one, or create one from a record in the block log.</string>
+    <string name="ext_wakechain_rule_add">Add rule</string>
+    <string name="ext_wakechain_rule_edit">Edit rule</string>
+    <string name="ext_wakechain_rule_title">%1$s → %2$s</string>
+    <string name="ext_wakechain_rule_sub">%1$s · %2$s</string>
+    <string name="ext_wakechain_rule_delete_title">Delete this rule?</string>
+    <string name="ext_wakechain_rule_delete_text">You can undo this within 10 minutes.</string>
+    <string name="ext_wakechain_rule_created">Rule created.</string>
+    <string name="ext_wakechain_effect_deny">Block</string>
+    <string name="ext_wakechain_effect_allow">Allow</string>
+    <string name="ext_wakechain_effect_deny_done">Blocked</string>
+    <string name="ext_wakechain_effect_allow_done">Allowed</string>
+    <string name="ext_wakechain_field_caller">Caller package</string>
+    <string name="ext_wakechain_field_caller_user">Caller user ID</string>
+    <string name="ext_wakechain_field_target">Woken app package</string>
+    <string name="ext_wakechain_field_target_user">Woken app user ID</string>
+    <string name="ext_wakechain_field_any_hint">Leave empty for any app</string>
+    <string name="ext_wakechain_field_any_user_hint">Leave empty for all users (0 = main, e.g. 999 = clone)</string>
+    <string name="ext_wakechain_field_component">Wake-up type</string>
+    <string name="ext_wakechain_field_priority">Priority (-1000 to 1000, higher wins)</string>
+    <string name="ext_wakechain_field_note">Note</string>
+    <string name="ext_wakechain_search_package">Search package</string>
+    <string name="ext_wakechain_component_any">Any type</string>
+    <string name="ext_wakechain_component_activity">Open screen</string>
+    <string name="ext_wakechain_component_service">Start service</string>
+    <string name="ext_wakechain_component_broadcast">Send broadcast</string>
+    <string name="ext_wakechain_component_provider">Access content</string>
+    <string name="ext_wakechain_undo">Undo</string>
+    <string name="ext_wakechain_undo_hint">A rule was just changed. You can undo it.</string>
+    <string name="ext_wakechain_undone">Undone.</string>
+    <string name="ext_wakechain_undo_expired">The undo window has expired.</string>
+
+    <!-- Block log -->
+    <string name="ext_wakechain_events_title">Block log</string>
+    <string name="ext_wakechain_events_empty">No records yet.</string>
+    <string name="ext_wakechain_events_clear">Clear records</string>
+    <string name="ext_wakechain_events_clear_title">Clear all records?</string>
+    <string name="ext_wakechain_events_clear_text">Block records and statistics will be deleted and cannot be restored.</string>
+    <string name="ext_wakechain_events_cleared">Records cleared.</string>
+    <string name="ext_wakechain_filter_all">All</string>
+    <string name="ext_wakechain_filter_blocked">Blocked</string>
+    <string name="ext_wakechain_filter_bypassed">Not enforced</string>
+    <string name="ext_wakechain_badge_bypassed">Not enforced</string>
+    <string name="ext_wakechain_event_sub">%1$s · %2$s · %3$s</string>
+    <string name="ext_wakechain_from_event_title">Create a rule from this record</string>
+    <string name="ext_wakechain_scope_title">Applies to</string>
+    <string name="ext_wakechain_scope_precise">Only this kind of wake-up</string>
+    <string name="ext_wakechain_scope_caller_target">This caller to this app</string>
+    <string name="ext_wakechain_scope_target">Any app to this app</string>
+    <string name="ext_wakechain_scope_precise_hint">Matches only wake-ups identical to this record.</string>
+    <string name="ext_wakechain_scope_caller_target_hint">Matches when this caller wakes this app in the same way.</string>
+    <string name="ext_wakechain_scope_target_hint">Matches when any app wakes this app in the same way.</string>
+    <string name="ext_wakechain_create_rule">Create rule</string>
+    <string name="ext_wakechain_view_diagnosis">View how it was decided</string>
+
+    <!-- Results (reason codes) -->
+    <string name="ext_wakechain_result_allowed">Allowed</string>
+    <string name="ext_wakechain_result_blocked">Blocked</string>
+    <string name="ext_wakechain_result_system_role">Started by a system component, allowed</string>
+    <string name="ext_wakechain_result_recent">App was just used, allowed</string>
+    <string name="ext_wakechain_result_notification">Opened from a notification, allowed</string>
+    <string name="ext_wakechain_result_push">Push message, allowed</string>
+    <string name="ext_wakechain_result_self">The app\'s own call, allowed</string>
+    <string name="ext_wakechain_result_target_foreground">App is in the foreground, allowed</string>
+    <string name="ext_wakechain_result_launcher">Opened from the home screen, allowed</string>
+    <string name="ext_wakechain_result_rule_allow">Allowed by your rule</string>
+    <string name="ext_wakechain_result_safe_action">Routine system notification, allowed</string>
+    <string name="ext_wakechain_result_disabled">Feature is off, allowed</string>
+    <string name="ext_wakechain_result_system_app">System app, allowed</string>
+    <string name="ext_wakechain_result_not_ready">Protection not ready yet, allowed</string>
+    <string name="ext_wakechain_result_critical">Critical system component, allowed</string>
+    <string name="ext_wakechain_result_target_running">App already running in the background, allowed</string>
+    <string name="ext_wakechain_result_foreground_caller">Started by a foreground app, allowed</string>
+    <string name="ext_wakechain_result_mode_allow">App mode is Allow, allowed</string>
+    <string name="ext_wakechain_result_paused">Rules paused, allowed</string>
+    <string name="ext_wakechain_result_default_allow">No matching rule, allowed</string>
+    <string name="ext_wakechain_result_mode_deny">Blocked by the app\'s mode</string>
+    <string name="ext_wakechain_result_rule_deny">Blocked by your rule</string>
+    <string name="ext_wakechain_result_default_deny">Blocked by the default setting</string>
+
+    <!-- Diagnosis -->
+    <string name="ext_wakechain_diagnose_title">How it was decided</string>
+    <string name="ext_wakechain_diagnose_blocked">Blocked: %1$s</string>
+    <string name="ext_wakechain_diagnose_allowed">Allowed: %1$s</string>
+    <string name="ext_wakechain_diagnose_differs">With today\'s rules the result would be different from back then.</string>
+    <string name="ext_wakechain_diagnose_gone">This record no longer exists.</string>
+    <string name="ext_wakechain_diagnose_steps">Checks</string>
+    <string name="ext_wakechain_diagnose_rule">Matched rule</string>
+    <string name="ext_wakechain_diagnose_target_state">App state at that time</string>
+    <string name="ext_wakechain_state_not_running">Not running</string>
+    <string name="ext_wakechain_state_background">Running in background</string>
+    <string name="ext_wakechain_state_foreground">Foreground</string>
+    <string name="ext_wakechain_state_frozen">Frozen</string>
+    <string name="ext_wakechain_step_system_uid">Is it a system app</string>
+    <string name="ext_wakechain_step_ready">Is protection ready</string>
+    <string name="ext_wakechain_step_enabled">Is the feature on</string>
+    <string name="ext_wakechain_step_suspended">Are rules paused</string>
+    <string name="ext_wakechain_step_self">Is it the app\'s own call</string>
+    <string name="ext_wakechain_step_critical">Is it a critical system component</string>
+    <string name="ext_wakechain_step_target_foreground">Is the app in the foreground</string>
+    <string name="ext_wakechain_step_foreground_caller">Is the caller in the foreground</string>
+    <string name="ext_wakechain_step_launcher">Was it opened from the home screen</string>
+    <string name="ext_wakechain_step_push">Is it a push message</string>
+    <string name="ext_wakechain_step_safe_action">Is it a routine system notification</string>
+    <string name="ext_wakechain_step_recent">Was the app just used</string>
+    <string name="ext_wakechain_step_rule">Decided by rules</string>
+    <string name="ext_wakechain_step_default">Default when no rule applies</string>
+    <string name="ext_wakechain_step_passed">No, keep checking</string>
+    <string name="ext_wakechain_step_matched">Yes</string>
+    <string name="ext_wakechain_step_decided_block">Decided to block here</string>
+    <string name="ext_wakechain_step_decided_allow">Decided to allow here</string>
+    <string name="ext_wakechain_step_sub">%1$s · %2$s</string>
+
+    <!-- Settings -->
+    <string name="ext_wakechain_settings_title">Settings</string>
+    <string name="ext_wakechain_set_enabled">Enabled</string>
+    <string name="ext_wakechain_set_enabled_hint">When off, all wake-ups are allowed.</string>
+    <string name="ext_wakechain_set_default">When no rule applies</string>
+    <string name="ext_wakechain_set_default_hint">Only affects background services and broadcasts, not screens or content access.</string>
+    <string name="ext_wakechain_set_log_mode">What to record</string>
+    <string name="ext_wakechain_log_mode_deny_only">Blocks only</string>
+    <string name="ext_wakechain_log_mode_wake">Blocks and wake-ups</string>
+    <string name="ext_wakechain_log_mode_all">Everything</string>
+    <string name="ext_wakechain_set_grace">Allow period after boot (seconds, 0–%1$d)</string>
+    <string name="ext_wakechain_set_grace_hint">Nothing is blocked during this time after the device or module starts, so startup is not disturbed.</string>
+    <string name="ext_wakechain_set_recent">Recently used protection (seconds, 0–%1$d)</string>
+    <string name="ext_wakechain_set_recent_hint">An app you just used is not blocked during this time. 0 turns it off.</string>
+    <string name="ext_wakechain_set_retention">Keep records for days (%1$d–%2$d)</string>
+    <string name="ext_wakechain_settings_out_of_range">The value is out of range and was not saved.</string>
+
+    <!-- App detail section -->
+    <string name="ext_wakechain_section_mode">Wake-up mode</string>
+    <string name="ext_wakechain_section_no_recent">Nothing blocked recently.</string>
+    <string name="ext_wakechain_section_recent_title">Blocked a wake-up by %1$s</string>
+    <string name="ext_wakechain_section_open_events">View block records</string>
+    <string name="ext_wakechain_section_open_home">Open Wake Chain</string>
+    <string name="ext_wakechain_section_unavailable">Can\'t read data right now.</string>
+
+    <!-- User logs -->
+    <string name="ext_wakechain_log_mode_allow">An app\'s wake-up mode was set to Allow</string>
+    <string name="ext_wakechain_log_mode_restrict">An app\'s wake-up mode was set to Restrict</string>
+    <string name="ext_wakechain_log_mode_strict">An app\'s wake-up mode was set to Strict</string>
+    <string name="ext_wakechain_log_source_user">by you</string>
+    <string name="ext_wakechain_log_source_model">by the assistant</string>
+    <string name="ext_wakechain_log_rule_saved_deny">Block rule saved (%1$s)</string>
+    <string name="ext_wakechain_log_rule_saved_allow">Allow rule saved (%1$s)</string>
+    <string name="ext_wakechain_log_rule_deleted_deny">Block rule deleted (%1$s)</string>
+    <string name="ext_wakechain_log_rule_deleted_allow">Allow rule deleted (%1$s)</string>
+    <string name="ext_wakechain_log_rule_undone">The last rule change was undone</string>
+    <string name="ext_wakechain_log_paused">The core is in safe mode, wake-up rules are paused</string>
+    <string name="ext_wakechain_log_resumed">Wake-up rules resumed</string>
+    <string name="ext_wakechain_log_sync_stalled">Rules have not finished syncing yet and will be retried</string>
+    <string name="ext_wakechain_log_bypass">%1$s blocks were not enforced by the system</string>
+</resources>

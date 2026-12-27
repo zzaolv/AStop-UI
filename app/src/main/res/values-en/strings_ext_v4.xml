@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- 进程管理表格与悬浮栏、应用唤醒链路首页 / 单应用页 / 今日记录。 -->
+<resources>
+    <string name="ext_process_col_name">Name</string>
+    <string name="ext_process_col_pid">PID</string>
+    <string name="ext_process_col_res">RES</string>
+    <string name="ext_process_col_cpu">CPU%</string>
+    <string name="ext_process_filter">Filter</string>
+    <string name="ext_process_filter_apps">Android apps</string>
+    <string name="ext_process_filter_native">Other processes</string>
+    <string name="ext_process_filter_all">All processes</string>
+    <string name="ext_process_group_procs">%1$d processes</string>
+    <string name="ext_process_expand">Expand</string>
+    <string name="ext_process_collapse">Collapse</string>
+    <string name="ext_process_open_app">View app processes</string>
+    <string name="ext_wakechain_master_title">Block app wake-ups</string>
+    <string name="ext_wakechain_stat_rules">Custom rules</string>
+    <string name="ext_wakechain_stat_today_blocked">Blocked today</string>
+    <string name="ext_wakechain_history">History</string>
+    <string name="ext_wakechain_filter_custom">Has custom rules</string>
+    <string name="ext_wakechain_apps_empty">No matching apps</string>
+    <string name="ext_wakechain_rule_count_badge">%1$d rules</string>
+    <string name="ext_wakechain_menu_more">More</string>
+    <string name="ext_wakechain_app_rules_title">Custom rules</string>
+    <string name="ext_wakechain_app_rules_empty">This app has no custom rules yet</string>
+    <string name="ext_wakechain_today_records">Today\'s records</string>
+    <string name="ext_wakechain_today_title">Today\'s app wake-up chain records</string>
+    <string name="ext_wakechain_today_total">Triggered today</string>
+    <string name="ext_wakechain_today_empty">No records today</string>
+    <string name="ext_wakechain_today_app_empty">No records for this app today</string>
+    <string name="ext_wakechain_pill_triggers">%1$d triggers</string>
+    <string name="ext_wakechain_pill_allowed">%1$d allowed</string>
+    <string name="ext_wakechain_pill_blocked">%1$d blocked</string>
+    <string name="ext_wakechain_record_title">%1$s %2$s</string>
+</resources>

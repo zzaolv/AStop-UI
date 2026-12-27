@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="diag_last_check">Last checked %1$s</string>
+    <string name="diag_checking">Checking…</string>
+    <string name="diag_probes_value">%1$d/%2$d connected</string>
+    <string name="diag_ext_running_value">%1$d running</string>
+    <string name="diag_db_value_idle">Check</string>
+    <string name="diag_checks_view_all">View all (%1$d)</string>
+    <string name="diag_section_not_found">This diagnostics item was not found</string>
+    <string name="diag_daemon_pending_text">A new daemon is ready and will switch when the screen next turns off. You can also finish it now.</string>
+    <string name="diag_kernel_explain_none">The daemon is not connected, so the event source is unavailable.</string>
+    <string name="diag_kernel_explain_auto">Picks the best event source for this device automatically.</string>
+    <string name="diag_kernel_explain_ebpf">Receives kernel events through the built-in AStop eBPF program, with the fastest response.</string>
+    <string name="diag_kernel_explain_rekernel">Receives kernel events through the Re:Kernel module.</string>
+    <string name="diag_kernel_explain_hook">Gets events through system hooks. Some features may be limited.</string>
+    <string name="diag_kernel_explain_off">Kernel events are off. Some features are limited.</string>
+    <string name="diag_kernel_missing">Missing capabilities</string>
+    <string name="diag_checks_empty">No checks</string>
+    <string name="diag_export_unsupported">Exporting a diagnostic bundle is not supported in this version</string>
+</resources>

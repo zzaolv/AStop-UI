@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="net_apps_title">Apps with net speed</string>
+    <string name="net_apps_note">%1$s · Traffic since boot</string>
+    <string name="net_apps_empty">No traffic records</string>
+    <string name="net_apps_unknown_uid">UID %1$d</string>
+    <string name="net_apps_more">%1$s and others (%2$d apps)</string>
+    <string name="net_apps_total">↓ %1$s · ↑ %2$s</string>
+</resources>

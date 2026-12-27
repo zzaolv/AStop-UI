@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- 核心（守护进程）写入的用户日志文案，键见 ui/common/LogText.kt。 -->
+<resources>
+    <string name="log_circuit_breaker_suspended">이 앱이 너무 자주 동결되어 동결을 일시 중지했습니다</string>
+    <string name="log_circuit_breaker_resumed">이 앱의 동결을 다시 시작했습니다</string>
+    <string name="log_model_freeze_at_adjusted">이 앱의 동결 시점을 조정했습니다</string>
+    <string name="log_safe_mode_entered">시스템 서비스가 비정상 재시작되어 안전 모드로 전환하고 프로세스 종료를 일시 중지했습니다(동결은 유지)</string>
+    <string name="log_safe_mode_cleared">안전 모드가 해제되어 정상 동작을 다시 시작했습니다</string>
+    <string name="log_cardless_killed">최근 작업 카드 없이 백그라운드에서 실행 중이어서 종료했습니다</string>
+    <string name="log_kill_policy_killed">백그라운드 실행 중 프로세스 설정에 따라 하위 프로세스를 종료했습니다</string>
+</resources>

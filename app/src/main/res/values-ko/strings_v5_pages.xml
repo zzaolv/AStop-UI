@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="pg5_events_title">앱 이벤트</string>
+    <string name="pg5_usage_title">앱 사용</string>
+    <string name="pg5_open_runtime">실행 상세</string>
+    <string name="pg5_usage_launches">실행</string>
+    <string name="pg5_usage_notifications">알림</string>
+    <string name="pg5_usage_wakeups">깨우기</string>
+    <string name="pg5_usage_frozen">동결 시간</string>
+    <string name="pg5_usage_sessions">사용 기록</string>
+    <string name="pg5_sessions_capped">기록이 많아 최근 기록만 표시합니다</string>
+    <string name="pg5_session_range">%1$s – %2$s</string>
+</resources>

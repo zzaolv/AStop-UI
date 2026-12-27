@@ -1,0 +1,15 @@
+build/
+.gradle/
+.kotlin/
+local.properties
+.idea/
+*.iml
+*.jks
+*.keystore
+
+# JVM 崩溃日志
+hs_err_pid*.log
+replay_pid*.log
+
+# Python 缓存
+__pycache__/
