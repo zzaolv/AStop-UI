@@ -1,0 +1,9 @@
+<resources>
+    <string name="app_name">AStop Demo</string>
+    <string name="simulated">模拟数据</string>
+    <string name="device">设备数据</string>
+    <string name="setup">部署状态 %1$s</string>
+    <string name="overview">%1$s · 已冻结 %2$d 个应用</string>
+    <string name="activation_required">请先激活授权</string>
+    <string name="read_failed">读取失败，请检查部署状态</string>
+</resources>

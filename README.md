@@ -5,6 +5,7 @@ AStop 2 的 Android 客户端。用 Kotlin 和 Jetpack Compose 实现应用管�
 | 你想做什么 | 从哪里开始 |
 |---|---|
 | 在没有 root 的设备上改界面 | [用模拟数据运行](#用模拟数据运行) |
+| 独立编译一个接入 SDK 的第三方 APK | [打开 demo 工程](demo/) |
 | 找到某个页面实际调用的接口 | [从界面找到接口](#从界面找到接口) |
 | 用自己的包名和签名开发 APK | [第三方 APK 接入](#第三方-apk-接入) |
 | 查看 SDK 的方法、状态和错误处理 | [core-sdk 接口速查](https://github.com/zzaolv/astop-core-dist#接口速查) |
@@ -50,6 +51,8 @@ SDK 版本由 [`coreSdk`](gradle/libs.versions.toml) 指定，仓库地址见 [s
 | 扩展管理 | `extensions.installed` 观察已安装扩展 | [ExtensionsViewModel](app/src/main/kotlin/com/zeaolv/astop/ui/extensions/ExtensionsViewModel.kt) |
 
 ## 第三方 APK 接入
+
+想先跑通一个最小工程，可以直接用 Android Studio 打开 [`demo/`](demo/)，选择 `app` 运行。也可以在仓库根目录执行 `./gradlew -p demo :app:assembleDebug`。Demo 自带 Gradle Wrapper，可单独复制，默认用模拟数据展示部署状态和冻结数量。
 
 自己写界面时，在 Android 应用的基础模块引入 `com.zeaolv.astop:core-sdk` 即可。无需依赖本仓库的 `app` 或 `designsystem` 模块。SDK 在你的应用内提供 Kotlin 接口，第三方 APK 使用自己的 `applicationId`、应用名和签名。
 
