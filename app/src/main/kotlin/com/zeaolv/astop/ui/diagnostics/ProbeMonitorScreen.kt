@@ -44,8 +44,9 @@ private fun kindOfProcess(name: String): ProbeProcessKind =
         name == "system_server" -> ProbeProcessKind.SYSTEM_SERVER
         name.startsWith("com.android.systemui") -> ProbeProcessKind.SYSTEMUI
         name.startsWith("com.google.android.gms") -> ProbeProcessKind.GMS
-        name.startsWith("com.oplus.battery") || name.startsWith("com.miui.powerkeeper") ->
-            ProbeProcessKind.VENDOR
+        name.startsWith("com.oplus.battery") ||
+            name.startsWith("com.oplus.athena") ||
+            name.startsWith("com.miui.powerkeeper") -> ProbeProcessKind.VENDOR
         else -> ProbeProcessKind.UNKNOWN
     }
 
